@@ -1,0 +1,414 @@
+{
+  "date": "2026-11-28",
+  "generatedAt": "2026-11-28T19:47:34.644Z",
+  "sourceSnapshotHash": "3a5f1b9fb19e00ee",
+  "feeds": [
+    {
+      "feed": "bbc-world",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "bbc-tech",
+      "ok": true,
+      "items": 21,
+      "kept": 20
+    },
+    {
+      "feed": "bbc-science",
+      "ok": true,
+      "items": 25,
+      "kept": 18
+    },
+    {
+      "feed": "bbc-culture",
+      "ok": true,
+      "items": 23,
+      "kept": 23
+    },
+    {
+      "feed": "bbc-sport",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "ap",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "verge",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "hn",
+      "ok": false,
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "feed": "google-trends",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "reddit-popular",
+      "ok": false,
+      "error": "HTTP 403"
+    }
+  ],
+  "picks": [
+    {
+      "id": "t82dd524a",
+      "title": "United Fidelity Bank seized in biggest US bank failure since 2024",
+      "url": "https://apnews.com/article/united-fidelity-bank-a01d066d778855d919761cc77e1b0b00",
+      "source": "AP News",
+      "domain": "apnews.com",
+      "feedId": "ap",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-11-28T17:30:00.000Z",
+      "score": 1.071,
+      "keys": {
+        "economy": 1,
+        "politics": 1,
+        "world": 1.5
+      }
+    },
+    {
+      "id": "t2bc6a70b",
+      "title": "Clashes erupt in Albania’s capital as protesters call for Prime Minister Edi Rama to resign",
+      "url": "https://apnews.com/article/albania-antigovernment-protest-rama-6f9308aae6e5919cdd8b921c1e1287e3",
+      "source": "AP News",
+      "domain": "apnews.com",
+      "feedId": "ap",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-11-28T17:54:00.000Z",
+      "score": 1.023,
+      "keys": {
+        "politics": 2,
+        "world": 1.5
+      }
+    },
+    {
+      "id": "tc6644893",
+      "title": "You can save $20 on Nimble’s splittable 10,000mAh power bank right now",
+      "url": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
+      "source": "The Verge",
+      "domain": "theverge.com",
+      "feedId": "verge",
+      "tier": "curated",
+      "kind": "news",
+      "section": "tech",
+      "publishedAt": "2026-11-28T16:24:18.000Z",
+      "score": 0.986,
+      "keys": {
+        "economy": 1,
+        "politics": 1,
+        "tech": 1.5
+      }
+    }
+  ],
+  "dropped": [
+    {
+      "id": "t805a5265",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tec89f056",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t8b5bc555",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tea32a82b",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tccb005aa",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t7954e56f",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t21d4ccee",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "te5f79411",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t6d1b1078",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t883ff1fa",
+      "feedId": "bbc-world",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t6f9e983e",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t01e43e6d",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "te52398fe",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t10136600",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t019c7b7f",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t43e9abbb",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tab380d34",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t98471ff2",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tbce9c3d1",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tfd5dcd6d",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tff3888f9",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t72a1a2ad",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tf6bc080e",
+      "feedId": "bbc-sport",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t5b0815cb",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t74132279",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t43672db8",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "td6cc6f2d",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t18f9d4af",
+      "feedId": "ap",
+      "reason": "tragedy"
+    }
+  ],
+  "pool": [
+    {
+      "id": "ta4178540",
+      "title": "Argentina's bid to stop Falklands oil drilling rejected",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t12ead7c2",
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t21d8bca4",
+      "title": "Spanish PM and rivals rally supporters in final pitch for votes",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t8f05146d",
+      "title": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t0ee55cb0",
+      "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t81a67048",
+      "title": "Two American Airlines planes clip wings before takeoff at Reagan airport",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "td72130f0",
+      "title": "'We couldn't give up that easily': Marching bands scramble to cover costs after Thanksgiving parade rearranged",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tbd6ce613",
+      "title": "Canada's top court largely upholds Quebec ban on religious symbols for public servants",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t05d3e5b4",
+      "title": "'It's impossible': Spain's young people on housing ahead of Sunday's election",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tbda37d1b",
+      "title": "Watch: BBC confronts German man suspected of supplying migrant gangs with small boats",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t22b662a3",
+      "title": "Watch: Roofs torn off and streets under water as severe weather hits US",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t1c974769",
+      "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t99499c5a",
+      "title": "Behind China's spectacular rise, voices who defied it say they are being drowned out",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "ta73fdec8",
+      "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t1b4d91da",
+      "title": "The Indian 'Tamasha queen' whose fans paid for a show that never happened",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t11c4d381",
+      "title": "Pensions and benefits services still down after 'cyber incident'",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t004b94d5",
+      "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t83034ad2",
+      "title": "Why is there a shortage of 'wizard' elevator mechanics?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "te6162371",
+      "title": "Asia made a big AI bet on Nvidia. What happens now?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t3e9db239",
+      "title": "Musk's plan to send a million SpaceX data satellites into space approved",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t93741d05",
+      "title": "Huawei found guilty of stealing US trade secrets but acquitted of racketeering",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t52a9ba1c",
+      "title": "EA adds AI-generated John Motson to FC 27 video game",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tdb38b8b4",
+      "title": "Zoe Kleinman: Nobody is irreplaceable - unless you're Jensen Huang",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t0ff725cb",
+      "title": "US attorney general dodges questions about Nvidia investigation",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t5de68533",
+      "title": "Why tiny cars are taking off across Europe",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tc4b16dee",
+      "title": "Faisal Islam: Fears over the AI boom haven't gone away",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tfbbd947e",
+      "title": "Helpful but awkward: My week with Meta's Muse ahead of its UK launch",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t9390548d",
+      "title": "Tech Life",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tc9198c66",
+      "title": "Tech Now",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t12ef8c59",
+      "title": "'Companies shouldn't need a child to tell them they're wrong' says girl on plastic toys in magazines",
+      "domain": "bbc.co.uk"
+    }
+  ]
+}
