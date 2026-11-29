@@ -1,0 +1,420 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T20:14:30.155Z",
+  "sourceSnapshotHash": "517a4cb57666e809",
+  "feeds": [
+    {
+      "feed": "bbc-world",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "bbc-tech",
+      "ok": true,
+      "items": 21,
+      "kept": 20
+    },
+    {
+      "feed": "bbc-science",
+      "ok": true,
+      "items": 25,
+      "kept": 20
+    },
+    {
+      "feed": "bbc-culture",
+      "ok": true,
+      "items": 21,
+      "kept": 20
+    },
+    {
+      "feed": "bbc-sport",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "ap",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "verge",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "hn",
+      "ok": true,
+      "items": 19,
+      "kept": 19
+    },
+    {
+      "feed": "google-trends",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "reddit-popular",
+      "ok": false,
+      "error": "HTTP 403"
+    }
+  ],
+  "picks": [
+    {
+      "id": "td047f40c",
+      "title": "Spain votes in an election dominated by housing issues and potential far-right gains",
+      "url": "https://apnews.com/article/spain-election-sanchez-abascal-feijoo-vox-pp-d441ffe5114eb065d18a2a90a4b3a19c",
+      "source": "AP News",
+      "domain": "apnews.com",
+      "feedId": "ap",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-11-29T17:39:00.000Z",
+      "score": 1.034,
+      "keys": {
+        "politics": 1,
+        "economy": 2,
+        "world": 1.5
+      }
+    },
+    {
+      "id": "tfe0de611",
+      "title": "College football | Latest News & Updates",
+      "url": "https://apnews.com/hub/college-football",
+      "source": "AP News",
+      "domain": "apnews.com",
+      "feedId": "ap",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-11-29T18:08:31.000Z",
+      "score": 1.024,
+      "keys": {
+        "sports": 1,
+        "culture": 2,
+        "world": 1.5
+      }
+    },
+    {
+      "id": "t04d7c1e8",
+      "title": "Iran’s currency hits another record low, and other Mideast news",
+      "url": "https://apnews.com/article/west-bank-gaza-israel-november-29-2026-3c8ad3d80773d80de6ed5968ae912c75",
+      "source": "AP News",
+      "domain": "apnews.com",
+      "feedId": "ap",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-11-29T19:54:00.000Z",
+      "score": 1.004,
+      "keys": {
+        "culture": 1,
+        "world": 1.5
+      }
+    }
+  ],
+  "dropped": [
+    {
+      "id": "tb6d4b381",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t2ce1fee0",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tdc87623e",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tb4570a46",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t805a5265",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tec89f056",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t8b5bc555",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tea32a82b",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t155860a0",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t6d1b1078",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t6f9e983e",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t01e43e6d",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "te52398fe",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t10136600",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t019c7b7f",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t43e9abbb",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t60e29e0a",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t785e1d66",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tab380d34",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t98471ff2",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tbce9c3d1",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tff3888f9",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t72a1a2ad",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tfd5dcd6d",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t43672db8",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "td6cc6f2d",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t3c917544",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t3dd931c0",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t9d109751",
+      "feedId": "ap",
+      "reason": "tragedy"
+    }
+  ],
+  "pool": [
+    {
+      "id": "t83ca4dc2",
+      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t7ea881c6",
+      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t563e95bc",
+      "title": "Switzerland votes to ease strict arms export rules",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "td62517c9",
+      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tff4c5612",
+      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "td4ab2da2",
+      "title": "Google halts 'illegal construction' of Belgian AI data centre",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "ta4178540",
+      "title": "Argentina's bid to stop Falklands oil drilling rejected",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t15eb69b0",
+      "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t12ead7c2",
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t13380afe",
+      "title": "Why Spain's election is so important",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t072040c9",
+      "title": "Can Kenya's rising political star turn popularity into a presidential bid?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t9405d37d",
+      "title": "Reform or tearing up a promise? The row over the Irish 'triple lock' explained",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "ta73fdec8",
+      "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t1b4d91da",
+      "title": "The Indian 'Tamasha queen' whose fans paid for a show that never happened",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t210c71fe",
+      "title": "Nigeria's acting legend who was loved across Africa and beyond",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t11c4d381",
+      "title": "Pensions and benefits services still down after 'cyber incident'",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t004b94d5",
+      "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t83034ad2",
+      "title": "Why is there a shortage of 'wizard' elevator mechanics?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "te6162371",
+      "title": "Asia made a big AI bet on Nvidia. What happens now?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t3e9db239",
+      "title": "Musk's plan to send a million SpaceX data satellites into space approved",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t93741d05",
+      "title": "Huawei found guilty of stealing US trade secrets but acquitted of racketeering",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t52a9ba1c",
+      "title": "EA adds AI-generated John Motson to FC 27 video game",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tdb38b8b4",
+      "title": "Zoe Kleinman: Nobody is irreplaceable - unless you're Jensen Huang",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t0ff725cb",
+      "title": "US attorney general dodges questions about Nvidia investigation",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t5de68533",
+      "title": "Why tiny cars are taking off across Europe",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tc4b16dee",
+      "title": "Faisal Islam: Fears over the AI boom haven't gone away",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tfbbd947e",
+      "title": "Helpful but awkward: My week with Meta's Muse ahead of its UK launch",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t9390548d",
+      "title": "Tech Life",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tc9198c66",
+      "title": "Tech Now",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t12ef8c59",
+      "title": "'Companies shouldn't need a child to tell them they're wrong' says girl on plastic toys in magazines",
+      "domain": "bbc.co.uk"
+    }
+  ]
+}
