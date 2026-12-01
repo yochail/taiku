@@ -1,0 +1,433 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T01:35:22.728Z",
+  "sourceSnapshotHash": "0ce7d999453ace7d",
+  "feeds": [
+    {
+      "feed": "bbc-world",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "bbc-tech",
+      "ok": true,
+      "items": 21,
+      "kept": 21
+    },
+    {
+      "feed": "bbc-science",
+      "ok": true,
+      "items": 25,
+      "kept": 22
+    },
+    {
+      "feed": "bbc-culture",
+      "ok": true,
+      "items": 25,
+      "kept": 24
+    },
+    {
+      "feed": "bbc-sport",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "ap",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "verge",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "hn",
+      "ok": true,
+      "items": 20,
+      "kept": 20
+    },
+    {
+      "feed": "google-trends",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "reddit-popular",
+      "ok": false,
+      "error": "HTTP 403"
+    }
+  ],
+  "picks": [
+    {
+      "id": "t351dd6dc",
+      "title": "Supreme Court weighs whether employees can sue under Title IX in fired Georgia Tech coach's case",
+      "url": "https://apnews.com/article/supreme-court-title-ix-machelle-joseph-4ba511c608a591496ba42e54ecb22638",
+      "source": "AP News",
+      "domain": "apnews.com",
+      "feedId": "ap",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-11-30T22:52:00.000Z",
+      "score": 1.138,
+      "keys": {
+        "tech": 1,
+        "economy": 1,
+        "sports": 1,
+        "politics": 1,
+        "world": 1.5
+      }
+    },
+    {
+      "id": "tf830f3fe",
+      "title": "Melania Trump covers the White House in blooms for Christmas — and there's a hologram tree",
+      "url": "https://apnews.com/article/melania-trump-white-house-holiday-decor-christmas-fde461c90507a37757dc1c4a2fdb8b03",
+      "source": "AP News",
+      "domain": "apnews.com",
+      "feedId": "ap",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-11-30T23:54:00.000Z",
+      "score": 1.084,
+      "keys": {
+        "politics": 1,
+        "religion": 1,
+        "world": 1.5
+      }
+    },
+    {
+      "id": "td4af335e",
+      "title": "NFL Scores, News & Stats | Latest Super Bowl News",
+      "url": "https://apnews.com/hub/nfl",
+      "source": "AP News",
+      "domain": "apnews.com",
+      "feedId": "ap",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-01T01:15:12.000Z",
+      "score": 1.057,
+      "keys": {
+        "sports": 1,
+        "culture": 1,
+        "world": 1.5
+      }
+    }
+  ],
+  "dropped": [
+    {
+      "id": "ta64b3275",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t9f0d84a5",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t3ae65309",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t155860a0",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t6f9e983e",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t01e43e6d",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "te52398fe",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t10136600",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t019c7b7f",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t43e9abbb",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t09903081",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t60e29e0a",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t005c1f1e",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t785e1d66",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t6d1b1078",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tcd7241cc",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tc9d88e38",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "taf85dff8",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tb1d383a9",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t76fc04aa",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t98471ff2",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tfd5dcd6d",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t6cb1ee4f",
+      "feedId": "bbc-sport",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t62a07269",
+      "feedId": "bbc-sport",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t1764f5c6",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tbdeba186",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t53d5c2d9",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tdc7d5b7d",
+      "feedId": "ap",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t115f4e91",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t1a8c4262",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t3d119bcf",
+      "feedId": "hn",
+      "reason": "tragedy"
+    }
+  ],
+  "pool": [
+    {
+      "id": "t50cc2dda",
+      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t024eaed6",
+      "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t45aa574d",
+      "title": "What Spain's election means for Europe",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tc8a5287e",
+      "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tcdf62936",
+      "title": "Estonia's border shutdown with Russia poses dilemma for families",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t18973ec2",
+      "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t64db7164",
+      "title": "Eight people arrested for allegedly assisting fugitive who gunned down police",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tdefc4c42",
+      "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t8c4b8272",
+      "title": "Bodies of woman and two children found in Sydney a day after husband drowned while fishing",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t7653c87e",
+      "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tf0dc1960",
+      "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t908bba34",
+      "title": "Modi revives bill to dramatically redraw India's political map",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t0f8bdcbe",
+      "title": "North Korea's Kim Jong Un heads to China for state visit",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t817a25eb",
+      "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t0aeb6953",
+      "title": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t97c90b81",
+      "title": "Ukraine curbing of news reports on Russian strikes criticised by press freedom group",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tad6a1964",
+      "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tafae7098",
+      "title": "Spain's far right eyeing role in power for first time in 51 years",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tdf9f160e",
+      "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t13380afe",
+      "title": "Why Spain's election is so important",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tf027e45d",
+      "title": "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t1ab96ecc",
+      "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "ta681c52a",
+      "title": "DWP cyber attack likely carried out using AI, says Burnham",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t9b6e93eb",
+      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t11c4d381",
+      "title": "Pensions and benefits services still down after 'cyber incident'",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t12ead7c2",
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t004b94d5",
+      "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t83034ad2",
+      "title": "Why is there a shortage of 'wizard' elevator mechanics?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "te6162371",
+      "title": "Asia made a big AI bet on Nvidia. What happens now?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t3e9db239",
+      "title": "Musk's plan to send a million SpaceX data satellites into space approved",
+      "domain": "bbc.co.uk"
+    }
+  ]
+}
