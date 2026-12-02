@@ -1,0 +1,418 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T10:32:14.237Z",
+  "sourceSnapshotHash": "2d204e76f72b62a9",
+  "feeds": [
+    {
+      "feed": "bbc-world",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "bbc-tech",
+      "ok": true,
+      "items": 21,
+      "kept": 19
+    },
+    {
+      "feed": "bbc-science",
+      "ok": true,
+      "items": 25,
+      "kept": 24
+    },
+    {
+      "feed": "bbc-culture",
+      "ok": true,
+      "items": 19,
+      "kept": 17
+    },
+    {
+      "feed": "bbc-sport",
+      "ok": true,
+      "items": 25,
+      "kept": 24
+    },
+    {
+      "feed": "ap",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "verge",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "hn",
+      "ok": true,
+      "items": 20,
+      "kept": 20
+    },
+    {
+      "feed": "google-trends",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "reddit-popular",
+      "ok": false,
+      "error": "HTTP 403"
+    }
+  ],
+  "picks": [
+    {
+      "id": "tc9f983cf",
+      "title": "Sir Michael Caine 'blew the doors off life': Royal Family leads tributes to acting legend",
+      "url": "https://www.bbc.co.uk/news/articles/cr89487pl9xyo",
+      "source": "BBC News",
+      "domain": "bbc.co.uk",
+      "feedId": "bbc-culture",
+      "tier": "curated",
+      "kind": "news",
+      "section": "culture",
+      "publishedAt": "2026-12-02T06:25:36.000Z",
+      "score": 0.98,
+      "keys": {
+        "culture": 2.5,
+        "memes": 1
+      }
+    },
+    {
+      "id": "t3f75ec08",
+      "title": "'Like Hogwarts' - why rising female tennis stars are off to US colleges",
+      "url": "https://www.bbc.co.uk/sport/tennis/articles/cq2e8x9mlyrro",
+      "source": "BBC News",
+      "domain": "bbc.co.uk",
+      "feedId": "bbc-world",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-02T07:25:46.000Z",
+      "score": 0.976,
+      "keys": {
+        "sports": 1,
+        "culture": 1,
+        "world": 1.5
+      }
+    },
+    {
+      "id": "t975dab3d",
+      "title": "National Trust launches 'radical' river restoration",
+      "url": "https://www.bbc.co.uk/news/articles/cw4gn5z58e3ro",
+      "source": "BBC News",
+      "domain": "bbc.co.uk",
+      "feedId": "bbc-science",
+      "tier": "curated",
+      "kind": "news",
+      "section": "science",
+      "publishedAt": "2026-12-02T08:29:02.000Z",
+      "score": 0.937,
+      "keys": {
+        "science": 1.5
+      }
+    }
+  ],
+  "dropped": [
+    {
+      "id": "t18ceec53",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t089304ff",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tbd48d3de",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "te1e2bf9d",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t0ba376a7",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t9390548d",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t6f9e983e",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t01e43e6d",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t10136600",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t019c7b7f",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t43e9abbb",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tacc12abd",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t49d17164",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "ta957276d",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t09903081",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t60e29e0a",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t005c1f1e",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t785e1d66",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t1c755936",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t703ce3a7",
+      "feedId": "bbc-culture",
+      "reason": "nsfw"
+    },
+    {
+      "id": "taf85dff8",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t5c01fe66",
+      "feedId": "bbc-sport",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t39c48d80",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t3aba5889",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t10db5c75",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t6055c15d",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t5960f5ee",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t1a029a15",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t5485f95e",
+      "feedId": "hn",
+      "reason": "tragedy"
+    }
+  ],
+  "pool": [
+    {
+      "id": "t7e526704",
+      "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t024a72c7",
+      "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t43069e46",
+      "title": "China tested a new space-based weapon, Pentagon says",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t7d8339d9",
+      "title": "North Korea and China pledged closer ties in Kim's first state visit",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tf54d180d",
+      "title": "Chinese cuisine gains Unesco cultural heritage status",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t3a13eff2",
+      "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "ta68ae1e7",
+      "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t3e7f9cb4",
+      "title": "California officials vote to strip John Wayne's name from airport",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t9b0469ba",
+      "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t9471b7a7",
+      "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tcf48c13e",
+      "title": "Spain's vote-winner vows to govern but not cling to power at all costs",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t5216b91c",
+      "title": "Watch: How Warren Buffett became a billionaire through investing",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t7bf55f31",
+      "title": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tfbdf4c24",
+      "title": "Trump given ‘magnificent’ rug with his face on it",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t4bf2afa7",
+      "title": "Inside a West Bank church set on fire by Israeli extremists",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t1113d814",
+      "title": "Why is ex-Philippines president Rodrigo Duterte on trial at the ICC?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t2eb1961a",
+      "title": "India wants a bigger parliament – but who wins, who loses?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t3f75ec08",
+      "title": "'Like Hogwarts' - why rising female tennis stars are off to US colleges",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t07d87797",
+      "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t1ab96ecc",
+      "title": "How Nvidia became a money-making machine worth trillions",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tfd1778b2",
+      "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t8ba57f2f",
+      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "ta8b23665",
+      "title": "Could hackers take control of your car?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "teec821ab",
+      "title": "Canada warns some public websites may go offline after AI cyber threats",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tcb0caa11",
+      "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "ta681c52a",
+      "title": "DWP cyber attack likely carried out using AI, says Burnham",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t9b6e93eb",
+      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t11c4d381",
+      "title": "Pensions and benefits services still down after 'cyber incident'",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t12ead7c2",
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t004b94d5",
+      "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
+      "domain": "bbc.co.uk"
+    }
+  ]
+}
