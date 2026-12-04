@@ -1,0 +1,405 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T20:35:10.338Z",
+  "sourceSnapshotHash": "6c06c0d7a9614b54",
+  "feeds": [
+    {
+      "feed": "bbc-world",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "bbc-tech",
+      "ok": true,
+      "items": 21,
+      "kept": 18
+    },
+    {
+      "feed": "bbc-science",
+      "ok": true,
+      "items": 25,
+      "kept": 21
+    },
+    {
+      "feed": "bbc-culture",
+      "ok": true,
+      "items": 17,
+      "kept": 16
+    },
+    {
+      "feed": "bbc-sport",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "ap",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "verge",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "hn",
+      "ok": true,
+      "items": 20,
+      "kept": 20
+    },
+    {
+      "feed": "google-trends",
+      "ok": true,
+      "items": 9,
+      "kept": 9
+    },
+    {
+      "feed": "reddit-popular",
+      "ok": false,
+      "error": "HTTP 403"
+    }
+  ],
+  "picks": [
+    {
+      "id": "t7807adb1",
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
+      "source": "BBC News",
+      "domain": "bbc.co.uk",
+      "feedId": "bbc-world",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-04T18:24:10.000Z",
+      "score": 1.13,
+      "keys": {
+        "tech": 1,
+        "politics": 1,
+        "economy": 1,
+        "world": 1.5
+      }
+    },
+    {
+      "id": "te64f2bed",
+      "title": "Ex-Trump national security adviser Bolton gets 6 months in prison for mishandling classified info",
+      "url": "https://apnews.com/article/bolton-trump-classified-information-sentence-3651cef49f0a7c6d6ea4a0cec0a59842",
+      "source": "AP News",
+      "domain": "apnews.com",
+      "feedId": "ap",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-04T20:27:00.000Z",
+      "score": 1.058,
+      "keys": {
+        "politics": 1,
+        "world": 1.5
+      }
+    },
+    {
+      "id": "tb8abbc25",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o",
+      "source": "BBC News",
+      "domain": "bbc.co.uk",
+      "feedId": "bbc-world",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-04T20:13:49.000Z",
+      "score": 1.052,
+      "keys": {
+        "politics": 1,
+        "world": 1.5
+      }
+    }
+  ],
+  "dropped": [
+    {
+      "id": "t7d574095",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t7f9e1cfd",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t6972c59e",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t7b1e7b47",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t8e39799a",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t9390548d",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t6f9e983e",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t01e43e6d",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t10136600",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t019c7b7f",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t43e9abbb",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tb4d57c29",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t4b8f9d37",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t595998eb",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t95b9a71f",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tadb68f2d",
+      "feedId": "bbc-science",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t48e0356e",
+      "feedId": "bbc-culture",
+      "reason": "nsfw"
+    },
+    {
+      "id": "t603c9e35",
+      "feedId": "bbc-culture",
+      "reason": "nsfw"
+    },
+    {
+      "id": "ta74fcd55",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t80a1f8ce",
+      "feedId": "bbc-sport",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t5bd18ed1",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t3e9d3cd3",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "te9de99e0",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tbe438d77",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t0c179031",
+      "feedId": "hn",
+      "reason": "injection"
+    },
+    {
+      "id": "tcb0cb86f",
+      "feedId": "hn",
+      "reason": "tragedy"
+    }
+  ],
+  "pool": [
+    {
+      "id": "t7807adb1",
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tb8abbc25",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t0662366b",
+      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tf57a85dd",
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t6ef32f67",
+      "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t8eb2cc8f",
+      "title": "Second US judge blocks Trump's plan to build giant arch",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tf051225a",
+      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t696b61d9",
+      "title": "Number of billionaires hits record high, banking giant says",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "te3e4bf6a",
+      "title": "Young Africans increasingly keen to study and work in China, report shows",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t0cbed7bb",
+      "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tc13a4ff4",
+      "title": "Remains of another 21 infants found at former mother-and-baby home",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t7ec57904",
+      "title": "Wall Street to launch all-night share trading",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tf5e09753",
+      "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t3f886abe",
+      "title": "Carney abandons 2030 climate target as his major projects bill advances",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t9df1b1f4",
+      "title": "China seeks to regulate relationships between humans and robots",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t2fec9ec1",
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tb907f5ad",
+      "title": "Race to form new Israeli governing coalition hit by ultimatum",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "td9c8e221",
+      "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t66bfbe5c",
+      "title": "Tech companies issue urgent call for advanced security over AI threat",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t9eafaa16",
+      "title": "How deadly riots in Indonesia's Papua region unfolded",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t30669c1f",
+      "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t693e6475",
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t458e8140",
+      "title": "Game companies told to do more to protect children from loot boxes",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "taaeac9d8",
+      "title": "Bitcoin hits two-year low over AI encryption fears",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t3c46c8d0",
+      "title": "Why people see totally different social media comments",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t33779825",
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tb82ab9b0",
+      "title": "What is the threat to online security and how worried should we be?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t82c34baf",
+      "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t68e40b93",
+      "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t987e4c03",
+      "title": "'It used to be against my morals': The young defence entrepreneurs",
+      "domain": "bbc.co.uk"
+    }
+  ]
+}
