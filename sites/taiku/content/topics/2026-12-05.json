@@ -1,0 +1,403 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T20:10:55.252Z",
+  "sourceSnapshotHash": "28c09c896240252d",
+  "feeds": [
+    {
+      "feed": "bbc-world",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "bbc-tech",
+      "ok": true,
+      "items": 21,
+      "kept": 20
+    },
+    {
+      "feed": "bbc-science",
+      "ok": true,
+      "items": 25,
+      "kept": 23
+    },
+    {
+      "feed": "bbc-culture",
+      "ok": true,
+      "items": 18,
+      "kept": 18
+    },
+    {
+      "feed": "bbc-sport",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "ap",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "verge",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "hn",
+      "ok": true,
+      "items": 20,
+      "kept": 20
+    },
+    {
+      "feed": "google-trends",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "reddit-popular",
+      "ok": false,
+      "error": "HTTP 403"
+    }
+  ],
+  "picks": [
+    {
+      "id": "t5eba77a4",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "source": "The Verge",
+      "domain": "theverge.com",
+      "feedId": "verge",
+      "tier": "curated",
+      "kind": "news",
+      "section": "tech",
+      "publishedAt": "2026-12-05T19:52:40.000Z",
+      "score": 0.974,
+      "keys": {
+        "tech": 3.5,
+        "memes": 0.7
+      }
+    },
+    {
+      "id": "tdd749b73",
+      "title": "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo",
+      "source": "BBC Sport",
+      "domain": "bbc.co.uk",
+      "feedId": "bbc-sport",
+      "tier": "curated",
+      "kind": "news",
+      "section": "sports",
+      "publishedAt": "2026-12-05T19:27:35.000Z",
+      "score": 0.929,
+      "keys": {
+        "memes": 0.7,
+        "sports": 1.5
+      }
+    },
+    {
+      "id": "tfb180df6",
+      "title": "Trump renames California forest after film star John Wayne",
+      "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo",
+      "source": "BBC News",
+      "domain": "bbc.co.uk",
+      "feedId": "bbc-world",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-05T16:59:38.000Z",
+      "score": 0.923,
+      "keys": {
+        "culture": 1,
+        "world": 1.5
+      }
+    }
+  ],
+  "dropped": [
+    {
+      "id": "t49d57092",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t6435a484",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "td1165155",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t3c5f5138",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t09deb47a",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t9390548d",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t6f9e983e",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t01e43e6d",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tc9198c66",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t10136600",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t019c7b7f",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t347c67ab",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tb4d57c29",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t4b8f9d37",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t595998eb",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tadb68f2d",
+      "feedId": "bbc-science",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t603c9e35",
+      "feedId": "bbc-culture",
+      "reason": "nsfw"
+    },
+    {
+      "id": "ta74fcd55",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t48e0356e",
+      "feedId": "bbc-culture",
+      "reason": "nsfw"
+    },
+    {
+      "id": "taf7eb837",
+      "feedId": "bbc-sport",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t09605bce",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t266c6c5d",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t3e9d3cd3",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tc5b43fb1",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tf2eb9576",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t0c0ae5cf",
+      "feedId": "ap",
+      "reason": "tragedy"
+    }
+  ],
+  "pool": [
+    {
+      "id": "te41ed461",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t041413f8",
+      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t64be8d41",
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t76be0da5",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "td8313b0d",
+      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "td7d0c4d1",
+      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tb8abbc25",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tca01348c",
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tf9be0ca7",
+      "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tfb180df6",
+      "title": "Trump renames California forest after film star John Wayne",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t33779825",
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t7807adb1",
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t8eb2cc8f",
+      "title": "Second US judge blocks Trump's plan to build giant arch",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tba2a004b",
+      "title": "Meet the face behind a viral AI chatbot",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "td01864d5",
+      "title": "What we know about deadly accident at Russian nuclear centre",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tbfcf5f20",
+      "title": "Why are Cubans scavenging for goods on a beach?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t9eafaa16",
+      "title": "How deadly riots in Indonesia's Papua region unfolded",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tad788622",
+      "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t8e7069de",
+      "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tfce143e0",
+      "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t54e05cb4",
+      "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t24c6e44d",
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tb21ec8c1",
+      "title": "Anthropic investor warns of 'human extinction' threat from AI",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tf57a85dd",
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t30669c1f",
+      "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t693e6475",
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t458e8140",
+      "title": "Game companies told to do more to protect children from loot boxes",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "taaeac9d8",
+      "title": "Bitcoin hits two-year low over AI encryption fears",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t3c46c8d0",
+      "title": "Why people see totally different social media comments",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t9df1b1f4",
+      "title": "China seeks to regulate relationships between humans and robots",
+      "domain": "bbc.co.uk"
+    }
+  ]
+}
