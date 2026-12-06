@@ -1,0 +1,435 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T20:11:18.246Z",
+  "sourceSnapshotHash": "eface137b2716915",
+  "feeds": [
+    {
+      "feed": "bbc-world",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "bbc-tech",
+      "ok": true,
+      "items": 21,
+      "kept": 21
+    },
+    {
+      "feed": "bbc-science",
+      "ok": true,
+      "items": 25,
+      "kept": 23
+    },
+    {
+      "feed": "bbc-culture",
+      "ok": true,
+      "items": 21,
+      "kept": 19
+    },
+    {
+      "feed": "bbc-sport",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "ap",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "verge",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "hn",
+      "ok": true,
+      "items": 20,
+      "kept": 20
+    },
+    {
+      "feed": "google-trends",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "reddit-popular",
+      "ok": false,
+      "error": "HTTP 403"
+    }
+  ],
+  "picks": [
+    {
+      "id": "ta822bd19",
+      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+      "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo",
+      "source": "BBC News",
+      "domain": "bbc.co.uk",
+      "feedId": "bbc-world",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-06T17:18:09.000Z",
+      "score": 1.07,
+      "keys": {
+        "politics": 1,
+        "culture": 1,
+        "world": 1.5
+      }
+    },
+    {
+      "id": "t7881df3a",
+      "title": "Israeli opposition leader Gadi Eisenkot says he has formed a new government for parliament approval",
+      "url": "https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165",
+      "source": "AP News",
+      "domain": "apnews.com",
+      "feedId": "ap",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-06T19:51:00.000Z",
+      "score": 1.054,
+      "keys": {
+        "politics": 1,
+        "world": 1.5
+      }
+    },
+    {
+      "id": "t7c97442f",
+      "title": "American choir's rendition of 500-year-old Indian song in Swiss church racks up 4M views on YouTube",
+      "url": "https://apnews.com/article/viral-video-indian-song-chanticleer-56e88c628c1fc65a0fb8a9f60b403718",
+      "source": "AP News",
+      "domain": "apnews.com",
+      "feedId": "ap",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-06T17:44:00.000Z",
+      "score": 1.035,
+      "keys": {
+        "religion": 1,
+        "culture": 1,
+        "world": 1.5
+      }
+    }
+  ],
+  "dropped": [
+    {
+      "id": "t3682812f",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t103c635a",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tb2b1bf20",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tbe8bcb6d",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t03bb464f",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t5b9e3907",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t10bfdb5d",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t49d57092",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "td02ef983",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t6435a484",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "te3fb9a1d",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t9390548d",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t6f9e983e",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t01e43e6d",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tc9198c66",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t10136600",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t019c7b7f",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t347c67ab",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tb4d57c29",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t4b8f9d37",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t595998eb",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t603c9e35",
+      "feedId": "bbc-culture",
+      "reason": "nsfw"
+    },
+    {
+      "id": "ta74fcd55",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t9e3056aa",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t64e2d528",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tc7805013",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t7f393a39",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t4c2b3302",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t4fd92d0d",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tf2eb9576",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tbf3ebe76",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tead0e370",
+      "feedId": "verge",
+      "reason": "tragedy"
+    }
+  ],
+  "pool": [
+    {
+      "id": "t31e1e2b0",
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t5bc3a151",
+      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "ta822bd19",
+      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t308bc932",
+      "title": "Gambian president wins third term in tight election",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t88c26658",
+      "title": "'Cutting contact with my family was devastating, but I found peace'",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t3d3dd9c8",
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "te41ed461",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t64be8d41",
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t76be0da5",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "td8313b0d",
+      "title": "Hezbollah says it is launching political campaign to defend its existence",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tfb180df6",
+      "title": "Trump renames California forest after film star John Wayne",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t2b733d7e",
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "td7d0c4d1",
+      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tb8abbc25",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t100ea425",
+      "title": "Hits, misses and hidden gems - the games that made 2026",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t0791e047",
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t24c6e44d",
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tb21ec8c1",
+      "title": "Anthropic investor warns of 'human extinction' threat from AI",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t09deb47a",
+      "title": "Meet the face behind a viral AI chatbot",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t33779825",
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tf57a85dd",
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t30669c1f",
+      "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t693e6475",
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t458e8140",
+      "title": "Game companies told to do more to protect children from loot boxes",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "taaeac9d8",
+      "title": "Bitcoin hits two-year low over AI encryption fears",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t3c46c8d0",
+      "title": "Why people see totally different social media comments",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t9df1b1f4",
+      "title": "China seeks to regulate relationships between humans and robots",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t7c798981",
+      "title": "Tech Life",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tb9512f08",
+      "title": "Tech Now",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tf7fcc75c",
+      "title": "Five celestial events to look out for this winter",
+      "domain": "bbc.co.uk"
+    }
+  ]
+}
