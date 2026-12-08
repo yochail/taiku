@@ -1,0 +1,381 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T01:41:08.279Z",
+  "sourceSnapshotHash": "fbfaaa0e9b79f679",
+  "feeds": [
+    {
+      "feed": "bbc-world",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "bbc-tech",
+      "ok": true,
+      "items": 21,
+      "kept": 19
+    },
+    {
+      "feed": "bbc-science",
+      "ok": true,
+      "items": 25,
+      "kept": 19
+    },
+    {
+      "feed": "bbc-culture",
+      "ok": true,
+      "items": 25,
+      "kept": 24
+    },
+    {
+      "feed": "bbc-sport",
+      "ok": true,
+      "items": 25,
+      "kept": 24
+    },
+    {
+      "feed": "ap",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "verge",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "hn",
+      "ok": true,
+      "items": 20,
+      "kept": 20
+    },
+    {
+      "feed": "google-trends",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "reddit-popular",
+      "ok": false,
+      "error": "HTTP 403"
+    }
+  ],
+  "picks": [
+    {
+      "id": "t83447376",
+      "title": "AI told the BBC how to build and detonate a bomb",
+      "url": "https://www.bbc.co.uk/news/videos/ck4gnx52g7ewo",
+      "source": "BBC News",
+      "domain": "bbc.co.uk",
+      "feedId": "bbc-science",
+      "tier": "curated",
+      "kind": "news",
+      "section": "science",
+      "publishedAt": "2026-12-07T23:02:57.000Z",
+      "score": 1.151,
+      "keys": {
+        "tech": 1,
+        "world": 1,
+        "culture": 1,
+        "science": 1.5
+      }
+    },
+    {
+      "id": "t429860fc",
+      "title": "Here are the first photos from NASA’s new Roman Space Telescope",
+      "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
+      "source": "The Verge",
+      "domain": "theverge.com",
+      "feedId": "verge",
+      "tier": "curated",
+      "kind": "news",
+      "section": "tech",
+      "publishedAt": "2026-12-07T23:46:01.000Z",
+      "score": 1.101,
+      "keys": {
+        "science": 2,
+        "tech": 1.5
+      }
+    },
+    {
+      "id": "t4a0c3c20",
+      "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
+      "url": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
+      "source": "The Verge",
+      "domain": "theverge.com",
+      "feedId": "verge",
+      "tier": "curated",
+      "kind": "news",
+      "section": "tech",
+      "publishedAt": "2026-12-07T23:53:58.000Z",
+      "score": 1.053,
+      "keys": {
+        "economy": 1,
+        "culture": 1,
+        "tech": 1.5
+      }
+    }
+  ],
+  "dropped": [
+    {
+      "id": "t32033748",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "td383d5d8",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tb9043700",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t6371956d",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t9390548d",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t6f9e983e",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t01e43e6d",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tc9198c66",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t10136600",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t019c7b7f",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "td9c1dcf2",
+      "feedId": "bbc-science",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t347c67ab",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tb4d57c29",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t4b8f9d37",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "ta1f3b526",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t03bb464f",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tb1cf97ca",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tbadc3c98",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t40f0e2c8",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t972336b9",
+      "feedId": "hn",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t73d38005",
+      "feedId": "hn",
+      "reason": "tragedy"
+    }
+  ],
+  "pool": [
+    {
+      "id": "t03603e64",
+      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t44bda099",
+      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t8ac23c2e",
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tc6a122a2",
+      "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tf665d648",
+      "title": "White House uses $300m in settlement funds for Trump's DC projects",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t543a7e9e",
+      "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t6bacfb5f",
+      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tb0510d0b",
+      "title": "Germany's 'White Tiger' online predator sentenced to over nine years",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "taaec8815",
+      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t80a9623b",
+      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tcb380467",
+      "title": "Nigeria declared free of Ebola after 42-day monitoring period",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t29c0d9f4",
+      "title": "New 23-hour-a-day Wall Street trading kicks off",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t9cc37906",
+      "title": "South Africa's ports face fresh disruption after cyber threat",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t5bc3a151",
+      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t7ff17fed",
+      "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "ta822bd19",
+      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t31e1e2b0",
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "ta4a4a149",
+      "title": "Senegal protesters demand easier access to EU visas after migrant boat tragedy",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t308bc932",
+      "title": "Gambian president wins third term in tight election",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t95c198bc",
+      "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "te6cf6e03",
+      "title": "Watch: Destruction as tornadoes hit southern US states",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tebe6d2fe",
+      "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t0b9289ff",
+      "title": "Seven key questions about the UK's social media ban for under-16s",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t5b0846ef",
+      "title": "UK social media ban for under-16s to start on 26 May",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tcd480546",
+      "title": "India wants to be a chip powerhouse. What's standing in its way?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t100ea425",
+      "title": "Hits, misses and hidden gems - the games that made 2026",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t0791e047",
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t24c6e44d",
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tb21ec8c1",
+      "title": "Anthropic investor warns of 'human extinction' threat from AI",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t09deb47a",
+      "title": "Meet the face behind a viral AI chatbot",
+      "domain": "bbc.co.uk"
+    }
+  ]
+}
