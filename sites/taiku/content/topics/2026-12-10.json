@@ -1,0 +1,385 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T02:44:43.415Z",
+  "sourceSnapshotHash": "733a27bf96618581",
+  "feeds": [
+    {
+      "feed": "bbc-world",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "bbc-tech",
+      "ok": true,
+      "items": 21,
+      "kept": 18
+    },
+    {
+      "feed": "bbc-science",
+      "ok": true,
+      "items": 25,
+      "kept": 16
+    },
+    {
+      "feed": "bbc-culture",
+      "ok": true,
+      "items": 21,
+      "kept": 19
+    },
+    {
+      "feed": "bbc-sport",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "ap",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "verge",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "hn",
+      "ok": true,
+      "items": 20,
+      "kept": 20
+    },
+    {
+      "feed": "google-trends",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "reddit-popular",
+      "ok": false,
+      "error": "HTTP 403"
+    }
+  ],
+  "picks": [
+    {
+      "id": "t994298a4",
+      "title": "Nvidia says it may owe large fines related to Taiwan deliveries as it reviews export compliance",
+      "url": "https://apnews.com/article/nvidia-sec-filing-deadline-10q-delay-4d11f1f603f376e65ce56a45adeed408",
+      "source": "AP News",
+      "domain": "apnews.com",
+      "feedId": "ap",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-10T00:27:00.000Z",
+      "score": 1.048,
+      "keys": {
+        "tech": 1,
+        "politics": 1,
+        "world": 1.5
+      }
+    },
+    {
+      "id": "tfeb04637",
+      "title": "AI attacks hit at least 17 states’ unemployment systems, 7 take portals offline, AP source says",
+      "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e",
+      "source": "AP News",
+      "domain": "apnews.com",
+      "feedId": "ap",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-10T01:28:00.000Z",
+      "score": 1.033,
+      "keys": {
+        "tech": 1,
+        "economy": 1,
+        "world": 1.5
+      }
+    },
+    {
+      "id": "tc8bee937",
+      "title": "Canada unveils new foreign policy to cut US reliance, building on Carney’s Davos speech",
+      "url": "https://apnews.com/article/canada-foreign-policy-carney-trump-davos-anand-19c5f4b44bedcc568ab3fa7093ba4fa8",
+      "source": "AP News",
+      "domain": "apnews.com",
+      "feedId": "ap",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-10T00:29:00.000Z",
+      "score": 1.001,
+      "keys": {
+        "politics": 1,
+        "world": 1.5
+      }
+    }
+  ],
+  "dropped": [
+    {
+      "id": "tf34a15ae",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t5851a108",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t95175d68",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tb6d99829",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tcbbb70c8",
+      "feedId": "bbc-tech",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t7c798981",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t9390548d",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t6f9e983e",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tc9198c66",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t10136600",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t019c7b7f",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t83447376",
+      "feedId": "bbc-science",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t22c1c25e",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t0953fa72",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t6f8dd17a",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t1d366018",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tc7e216d9",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t89c318cf",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tc28134b3",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t2d083715",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tf4ddf373",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t711bbe09",
+      "feedId": "ap",
+      "reason": "tragedy"
+    }
+  ],
+  "pool": [
+    {
+      "id": "t119ffac2",
+      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t9b2a81fb",
+      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "te04db52c",
+      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "te09d9524",
+      "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t9a9c6033",
+      "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tabc88faa",
+      "title": "Elephant grave offers rare glimpse into life of early humans",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t64de44e1",
+      "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t6816fc7e",
+      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t158a792d",
+      "title": "TikTok first company to be fined under Australia's social media ban",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t64c649c0",
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t28ff0900",
+      "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "te0c58d08",
+      "title": "World on borrowed time with AI safety, Microsoft warns",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tac0a3b96",
+      "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t659a883a",
+      "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t849ba10e",
+      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t29c4dfb0",
+      "title": "North Koreans told to use app to donate for warships",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t70f9fa50",
+      "title": "Two years after Assad, optimism gives way to realism in Syria",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tadc7196d",
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t8976cebc",
+      "title": "Nasa publishes first images of the Universe from new space telescope",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tb5bd2dce",
+      "title": "Zimbabwe brings home remains of 12 ancestors from UK",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t3439303f",
+      "title": "Kenya court declares $2.5bn US health deal unconstitutional",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t092379b0",
+      "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t80f0a3c7",
+      "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t77b6e09c",
+      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "te4813175",
+      "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tc39b1bc2",
+      "title": "Hacking suspects face online curbs in UK cyber-crime action plan",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tf4924fa6",
+      "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tafb7136e",
+      "title": "A resurgence for the soap that grows on trees",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "teb2cff6b",
+      "title": "Social media ban will be 'emergency brake' for online harm to children, government says",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tbaa23c87",
+      "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+      "domain": "bbc.co.uk"
+    }
+  ]
+}
