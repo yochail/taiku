@@ -1,0 +1,401 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T05:38:11.927Z",
+  "sourceSnapshotHash": "39f290c935089bb1",
+  "feeds": [
+    {
+      "feed": "bbc-world",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "bbc-tech",
+      "ok": true,
+      "items": 21,
+      "kept": 16
+    },
+    {
+      "feed": "bbc-science",
+      "ok": true,
+      "items": 25,
+      "kept": 20
+    },
+    {
+      "feed": "bbc-culture",
+      "ok": true,
+      "items": 25,
+      "kept": 23
+    },
+    {
+      "feed": "bbc-sport",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "ap",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "verge",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "hn",
+      "ok": true,
+      "items": 19,
+      "kept": 19
+    },
+    {
+      "feed": "google-trends",
+      "ok": true,
+      "items": 10,
+      "kept": 9
+    },
+    {
+      "feed": "reddit-popular",
+      "ok": false,
+      "error": "HTTP 403"
+    }
+  ],
+  "picks": [
+    {
+      "id": "t938a5c5d",
+      "title": "Government investigating breach appearing to expose royals and ex-PMs' passports",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo",
+      "source": "BBC News",
+      "domain": "bbc.co.uk",
+      "feedId": "bbc-tech",
+      "tier": "curated",
+      "kind": "news",
+      "section": "tech",
+      "publishedAt": "2026-12-11T05:24:33.000Z",
+      "score": 1.081,
+      "keys": {
+        "politics": 1,
+        "memes": 1,
+        "tech": 1.5
+      }
+    },
+    {
+      "id": "tb18a9bd5",
+      "title": "Eisenkot wins vote to become Israel’s new prime minister, and other Mideast news",
+      "url": "https://apnews.com/article/israel-eisenkot-netanyahu-gaza-parliament-1c3b9f1c064a12c1201854726bd83789",
+      "source": "AP News",
+      "domain": "apnews.com",
+      "feedId": "ap",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-11T01:52:00.000Z",
+      "score": 1.046,
+      "keys": {
+        "politics": 1,
+        "culture": 1,
+        "world": 1.5
+      }
+    },
+    {
+      "id": "tdd389cbd",
+      "title": "The next BioShock is a new shooter called Memento Mori",
+      "url": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake",
+      "source": "The Verge",
+      "domain": "theverge.com",
+      "feedId": "verge",
+      "tier": "curated",
+      "kind": "news",
+      "section": "tech",
+      "publishedAt": "2026-12-11T02:12:06.000Z",
+      "score": 1.045,
+      "keys": {
+        "culture": 1,
+        "memes": 0.7,
+        "tech": 1.5
+      }
+    }
+  ],
+  "dropped": [
+    {
+      "id": "t7646154d",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t045a6bc4",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t69066b9c",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t4eb7c19e",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t7c798981",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t9390548d",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t6f9e983e",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tc9198c66",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t10136600",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t019c7b7f",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tb513bd9b",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "te3fc74af",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t9edc7257",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t22c1c25e",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t0953fa72",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t6f8dd17a",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "te7d15107",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t207c82b9",
+      "feedId": "ap",
+      "reason": "nsfw"
+    },
+    {
+      "id": "t6d9c8349",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t1d366018",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t1ccd12f1",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "te9cdd81c",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t1d59ed81",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tff5432ff",
+      "feedId": "hn",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t5324fadc",
+      "feedId": "hn",
+      "reason": "tragedy"
+    }
+  ],
+  "pool": [
+    {
+      "id": "te0092551",
+      "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "te32ba435",
+      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t5e5057c6",
+      "title": "Anthony Albanese reassures Australians after high profile cyber attacks",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tfbc08bc5",
+      "title": "Who is Time Person of The Year Dario Amodei?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t555bfebb",
+      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t200db28e",
+      "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tb2274ea4",
+      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t809ddbd5",
+      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t5d5acf87",
+      "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "ted9c627e",
+      "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t9dcbfdc5",
+      "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t6856c0af",
+      "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "ta68e3d83",
+      "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "ta00e32a1",
+      "title": "Chinese graduates are paying to secure office jobs - only to find they are being scammed",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tcc5b3615",
+      "title": "Kenya's capital risks running out of water by April 2027 if rains fail",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tefc4734a",
+      "title": "ChatGPT spots man is having stroke in chat about tech support",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t092379b0",
+      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t70b49d16",
+      "title": "Elephants join search for Indian tiger on the loose for six days",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t9b2a81fb",
+      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t8535fbdb",
+      "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "te04db52c",
+      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t938a5c5d",
+      "title": "Government investigating breach appearing to expose royals and ex-PMs' passports",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t2f103f9b",
+      "title": "Why packaging is becoming collectable",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tcc1816c1",
+      "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tf7e95182",
+      "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t158a792d",
+      "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t80f0a3c7",
+      "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t77b6e09c",
+      "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "te4813175",
+      "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t432035bb",
+      "title": "Tech Life",
+      "domain": "bbc.co.uk"
+    }
+  ]
+}
