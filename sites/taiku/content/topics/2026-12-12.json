@@ -1,0 +1,410 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T05:35:41.934Z",
+  "sourceSnapshotHash": "dc09b77ee41a32ef",
+  "feeds": [
+    {
+      "feed": "bbc-world",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "bbc-tech",
+      "ok": true,
+      "items": 21,
+      "kept": 20
+    },
+    {
+      "feed": "bbc-science",
+      "ok": true,
+      "items": 25,
+      "kept": 22
+    },
+    {
+      "feed": "bbc-culture",
+      "ok": true,
+      "items": 25,
+      "kept": 23
+    },
+    {
+      "feed": "bbc-sport",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "ap",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "verge",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "hn",
+      "ok": true,
+      "items": 20,
+      "kept": 20
+    },
+    {
+      "feed": "google-trends",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "reddit-popular",
+      "ok": false,
+      "error": "HTTP 403"
+    }
+  ],
+  "picks": [
+    {
+      "id": "t9145730a",
+      "title": "India’s Modi arrives in Canada with a trade deal in sight 2 years after diplomatic expulsions",
+      "url": "https://apnews.com/article/canada-india-modi-visit-carney-04764c626bb9d83a1aa1f2711492f429",
+      "source": "AP News",
+      "domain": "apnews.com",
+      "feedId": "ap",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-12T03:08:00.000Z",
+      "score": 1.07,
+      "keys": {
+        "politics": 1,
+        "economy": 1,
+        "world": 1.5
+      }
+    },
+    {
+      "id": "t1db77c3f",
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
+      "source": "BBC News",
+      "domain": "bbc.co.uk",
+      "feedId": "bbc-world",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-12T03:54:14.000Z",
+      "score": 1.017,
+      "keys": {
+        "politics": 1,
+        "world": 1.5
+      }
+    },
+    {
+      "id": "ta95b2de5",
+      "title": "A new federal ban will eviscerate the market for hemp THC seltzers and gummies, industry says",
+      "url": "https://apnews.com/article/hemp-thc-marijuana-ban-congress-e184838f9f8375ead43f1c7a5c7259b2",
+      "source": "AP News",
+      "domain": "apnews.com",
+      "feedId": "ap",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-12T00:24:00.000Z",
+      "score": 0.992,
+      "keys": {
+        "economy": 1,
+        "politics": 1,
+        "world": 1.5
+      }
+    }
+  ],
+  "dropped": [
+    {
+      "id": "t7283cfd3",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tbba42cd4",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t69066b9c",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "ta3a653a2",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t045a6bc4",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tb51b123c",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t0f864c90",
+      "feedId": "bbc-tech",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t7c798981",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t9390548d",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t6f9e983e",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tb9512f08",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tc9198c66",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t10136600",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t1eaae692",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tb513bd9b",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "te3fc74af",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t9edc7257",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t6f8dd17a",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tc5b32473",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t1b0c89b3",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tfe3f8e0c",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t2643f58b",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t3dce7604",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tf2a9bee0",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tad77e640",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t4bd05a44",
+      "feedId": "hn",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tab402e77",
+      "feedId": "hn",
+      "reason": "tragedy"
+    }
+  ],
+  "pool": [
+    {
+      "id": "t9f2d3ae4",
+      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t1db77c3f",
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t938a5c5d",
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "te0092551",
+      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t359a623c",
+      "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t809ddbd5",
+      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t5d5acf87",
+      "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t555bfebb",
+      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t5ab825fd",
+      "title": "Men posing as hockey players for US visas admit never playing hockey, Pakistan police say",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t6b0b0697",
+      "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t70cdf179",
+      "title": "The woman erasing tattoos of her ex's name after saying he coerced her into them",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t7568e0f0",
+      "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t3724550f",
+      "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tb0ae7483",
+      "title": "President Trump is now an FBI Special Agent. What does that mean?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t722246ed",
+      "title": "Eritreans flee to the mountains as military call-up intensifies",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "td231ff3e",
+      "title": "Cubans' mental health at breaking point as US blockade bites",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "te32ba435",
+      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t9328e2a3",
+      "title": "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t53f371c3",
+      "title": "What to know about the new US ban on popular hemp products",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t32cf8301",
+      "title": "Ryanair reports data breach, affecting half a million passengers",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "te1d97da8",
+      "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t62cefcf3",
+      "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t84f94299",
+      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t4320873f",
+      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tfbc08bc5",
+      "title": "Who is Time Person of The Year Dario Amodei?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t2f103f9b",
+      "title": "Why packaging is becoming collectable",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tb2274ea4",
+      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tefc4734a",
+      "title": "ChatGPT spots man is having stroke in chat about tech support",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tcc1816c1",
+      "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "ta68e3d83",
+      "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+      "domain": "bbc.co.uk"
+    }
+  ]
+}
