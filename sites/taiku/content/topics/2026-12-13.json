@@ -1,0 +1,410 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T04:10:14.544Z",
+  "sourceSnapshotHash": "bdf46cf1809ec960",
+  "feeds": [
+    {
+      "feed": "bbc-world",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "bbc-tech",
+      "ok": true,
+      "items": 21,
+      "kept": 20
+    },
+    {
+      "feed": "bbc-science",
+      "ok": true,
+      "items": 25,
+      "kept": 22
+    },
+    {
+      "feed": "bbc-culture",
+      "ok": true,
+      "items": 25,
+      "kept": 22
+    },
+    {
+      "feed": "bbc-sport",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "ap",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "verge",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "hn",
+      "ok": true,
+      "items": 20,
+      "kept": 20
+    },
+    {
+      "feed": "google-trends",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "reddit-popular",
+      "ok": false,
+      "error": "HTTP 403"
+    }
+  ],
+  "picks": [
+    {
+      "id": "td4fbdf54",
+      "title": "NHL Scores, News & Stats | Latest NHL News",
+      "url": "https://apnews.com/hub/nhl",
+      "source": "AP News",
+      "domain": "apnews.com",
+      "feedId": "ap",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-13T03:46:03.000Z",
+      "score": 1.057,
+      "keys": {
+        "sports": 1,
+        "culture": 1,
+        "world": 1.5
+      }
+    },
+    {
+      "id": "tae676a25",
+      "title": "Associated Press News: Breaking News | Latest News Today",
+      "url": "https://apnews.com/",
+      "source": "AP News",
+      "domain": "apnews.com",
+      "feedId": "ap",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-13T02:43:29.000Z",
+      "score": 0.977,
+      "keys": {
+        "culture": 1,
+        "world": 1.5
+      }
+    },
+    {
+      "id": "t9fe9b51c",
+      "title": "Protest against Israel’s new government leads to arrests, and more Mideast news",
+      "url": "https://apnews.com/article/mideast-december-12-2026-605b5a05d0d54e8ab7e312193ff87972",
+      "source": "AP News",
+      "domain": "apnews.com",
+      "feedId": "ap",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-12T22:11:00.000Z",
+      "score": 0.965,
+      "keys": {
+        "politics": 3,
+        "culture": 1,
+        "world": 1.5
+      }
+    }
+  ],
+  "dropped": [
+    {
+      "id": "tf52f7a30",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t2aacc0ee",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tc9a78785",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tbba42cd4",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t69066b9c",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "ta3a653a2",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tb51b123c",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t0f864c90",
+      "feedId": "bbc-tech",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t7c798981",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t9390548d",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t6f9e983e",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tb9512f08",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tc9198c66",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t10136600",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t65492024",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t1eaae692",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tb513bd9b",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "te3fc74af",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t9edc7257",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "td44d994d",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tf2a9bee0",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tcc7d0535",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t182111f9",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tf6bd0f01",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "td6a0c951",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t038d7aa3",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t145f5dd3",
+      "feedId": "verge",
+      "reason": "tragedy"
+    }
+  ],
+  "pool": [
+    {
+      "id": "t7c79d1c6",
+      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tf54855dd",
+      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t98790026",
+      "title": "500 applications and no luck: A top student's battle to find a job in China",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "ta2f5dd47",
+      "title": "Belgium's prime minister resigns after failed budget negotiations",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tb25cd3d8",
+      "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t1c8afee6",
+      "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t32cf8301",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t9f2d3ae4",
+      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t1db77c3f",
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t0ec86898",
+      "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t6008aeca",
+      "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t359a623c",
+      "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t809ddbd5",
+      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tf9661333",
+      "title": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "te0389240",
+      "title": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t6b0b0697",
+      "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t70cdf179",
+      "title": "The woman erasing tattoos of her ex's name after saying he coerced her into them",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t7568e0f0",
+      "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "te1d97da8",
+      "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t938a5c5d",
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t62cefcf3",
+      "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t84f94299",
+      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t4320873f",
+      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tfbc08bc5",
+      "title": "Who is Time Person of The Year Dario Amodei?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t2f103f9b",
+      "title": "Why packaging is becoming collectable",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tb2274ea4",
+      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tefc4734a",
+      "title": "ChatGPT spots man is having stroke in chat about tech support",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tcc1816c1",
+      "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "ta68e3d83",
+      "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t432035bb",
+      "title": "Tech Life",
+      "domain": "bbc.co.uk"
+    }
+  ]
+}
