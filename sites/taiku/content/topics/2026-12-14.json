@@ -1,0 +1,409 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T03:35:26.970Z",
+  "sourceSnapshotHash": "2590a449643d89e5",
+  "feeds": [
+    {
+      "feed": "bbc-world",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "bbc-tech",
+      "ok": true,
+      "items": 21,
+      "kept": 21
+    },
+    {
+      "feed": "bbc-science",
+      "ok": true,
+      "items": 25,
+      "kept": 19
+    },
+    {
+      "feed": "bbc-culture",
+      "ok": true,
+      "items": 22,
+      "kept": 19
+    },
+    {
+      "feed": "bbc-sport",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "ap",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "verge",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "hn",
+      "ok": true,
+      "items": 20,
+      "kept": 20
+    },
+    {
+      "feed": "google-trends",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "reddit-popular",
+      "ok": false,
+      "error": "HTTP 403"
+    }
+  ],
+  "picks": [
+    {
+      "id": "t55690ff2",
+      "title": "Serbia increases security at military facilities following deadly blasts, acting president says",
+      "url": "https://apnews.com/article/serbia-blast-factory-baric-investigation-russia-39ab602ec724daa5d71201a8e8742f84",
+      "source": "AP News",
+      "domain": "apnews.com",
+      "feedId": "ap",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-14T03:24:00.000Z",
+      "score": 1.014,
+      "keys": {
+        "politics": 1,
+        "world": 2.5
+      }
+    },
+    {
+      "id": "t767ee64e",
+      "title": "Should India's bank customers be worried about their money?",
+      "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o",
+      "source": "BBC News",
+      "domain": "bbc.co.uk",
+      "feedId": "bbc-tech",
+      "tier": "curated",
+      "kind": "news",
+      "section": "tech",
+      "publishedAt": "2026-12-13T23:34:11.000Z",
+      "score": 0.97,
+      "keys": {
+        "economy": 1,
+        "politics": 1,
+        "tech": 1.5
+      }
+    },
+    {
+      "id": "tfffee354",
+      "title": "Latest news",
+      "url": "https://apnews.com/hub/latest-news",
+      "source": "AP News",
+      "domain": "apnews.com",
+      "feedId": "ap",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-14T01:41:53.000Z",
+      "score": 0.961,
+      "keys": {
+        "culture": 1,
+        "world": 1.5
+      }
+    }
+  ],
+  "dropped": [
+    {
+      "id": "tf7e0c6c0",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t38691595",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tb248e94c",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t45d704ca",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tf54855dd",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t2f293fa3",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tc9a78785",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tbba42cd4",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t5de92664",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tb51b123c",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t0f864c90",
+      "feedId": "bbc-tech",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t7c798981",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t9390548d",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t6f9e983e",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tb9512f08",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tc9198c66",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t10136600",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t65492024",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t4ba8231c",
+      "feedId": "bbc-sport",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t079cbc72",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tbbf5c541",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t41727988",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t68140fee",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t5bd88893",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t8bc41f56",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tf39ba015",
+      "feedId": "verge",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t145f5dd3",
+      "feedId": "verge",
+      "reason": "tragedy"
+    }
+  ],
+  "pool": [
+    {
+      "id": "t5fb50895",
+      "title": "Burnham will call out Putin if he joins G20 via video",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tc81aff35",
+      "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t816bf634",
+      "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t7ab195d3",
+      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t98790026",
+      "title": "500 applications and no luck: A top student's battle to find a job in China",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t98708cae",
+      "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tf23fbb97",
+      "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "ta88a7996",
+      "title": "Escaped tiger recaptured alive in India after a week on loose",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "ta2f5dd47",
+      "title": "Belgium's prime minister resigns after failed budget negotiations",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tb25cd3d8",
+      "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t1c8afee6",
+      "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t67b98d84",
+      "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t7c79d1c6",
+      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "te0389240",
+      "title": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t6b0b0697",
+      "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t767ee64e",
+      "title": "Should India's bank customers be worried about their money?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t32cf8301",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "te1d97da8",
+      "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t938a5c5d",
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t62cefcf3",
+      "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t84f94299",
+      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t4320873f",
+      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tfbc08bc5",
+      "title": "Who is Time Person of The Year Dario Amodei?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t2f103f9b",
+      "title": "Why packaging is becoming collectable",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tb2274ea4",
+      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tefc4734a",
+      "title": "ChatGPT spots man is having stroke in chat about tech support",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tcc1816c1",
+      "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t432035bb",
+      "title": "Tech Life",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t45200a65",
+      "title": "Tech Now",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t3ebc1f42",
+      "title": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
+      "domain": "bbc.co.uk"
+    }
+  ]
+}
