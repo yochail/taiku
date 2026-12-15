@@ -1,0 +1,391 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T09:53:01.763Z",
+  "sourceSnapshotHash": "e3f5512fb61c9eed",
+  "feeds": [
+    {
+      "feed": "bbc-world",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "bbc-tech",
+      "ok": true,
+      "items": 21,
+      "kept": 20
+    },
+    {
+      "feed": "bbc-science",
+      "ok": true,
+      "items": 25,
+      "kept": 18
+    },
+    {
+      "feed": "bbc-culture",
+      "ok": true,
+      "items": 23,
+      "kept": 23
+    },
+    {
+      "feed": "bbc-sport",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "ap",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "verge",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "hn",
+      "ok": true,
+      "items": 20,
+      "kept": 20
+    },
+    {
+      "feed": "google-trends",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "reddit-popular",
+      "ok": false,
+      "error": "HTTP 403"
+    }
+  ],
+  "picks": [
+    {
+      "id": "tb522ff74",
+      "title": "G20 summit opens with leaders split on AI governance, trade and Ukraine",
+      "url": "https://apnews.com/article/g20-summit-trump-russia-ukraine-ai-trade-57633b4da949fe97cfe275ca7741b48d",
+      "source": "AP News",
+      "domain": "apnews.com",
+      "feedId": "ap",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-15T07:59:00.000Z",
+      "score": 1.144,
+      "keys": {
+        "tech": 1,
+        "politics": 1,
+        "economy": 1,
+        "world": 1.5
+      }
+    },
+    {
+      "id": "te3779d8e",
+      "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
+      "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo",
+      "source": "BBC News",
+      "domain": "bbc.co.uk",
+      "feedId": "bbc-world",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-15T07:53:08.000Z",
+      "score": 1.009,
+      "keys": {
+        "politics": 1,
+        "world": 1.5
+      }
+    },
+    {
+      "id": "t179085a6",
+      "title": "The teen sprinter whose unusual style went viral",
+      "url": "https://www.bbc.co.uk/sport/athletics/articles/c9j3kgd5yk7zo",
+      "source": "BBC Sport",
+      "domain": "bbc.co.uk",
+      "feedId": "bbc-sport",
+      "tier": "curated",
+      "kind": "news",
+      "section": "sports",
+      "publishedAt": "2026-12-15T06:32:28.000Z",
+      "score": 0.994,
+      "keys": {
+        "culture": 1,
+        "memes": 0.7,
+        "sports": 1.5
+      }
+    }
+  ],
+  "dropped": [
+    {
+      "id": "tadb1dc7e",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t3b8a4aff",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tab3edf02",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t4e9cdb12",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t0c9c746a",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t38691595",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t0f864c90",
+      "feedId": "bbc-tech",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t7c798981",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t9390548d",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t6f9e983e",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tb9512f08",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tc9198c66",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t10136600",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t28dabc72",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t2f293fa3",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tee2b9b22",
+      "feedId": "bbc-sport",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tc6606c8e",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tbbf5c541",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t21e00cf2",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t60f511b2",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tabef694b",
+      "feedId": "ap",
+      "reason": "duplicate"
+    },
+    {
+      "id": "ta4a327d7",
+      "feedId": "hn",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t08eb8039",
+      "feedId": "google-trends",
+      "reason": "empty"
+    }
+  ],
+  "pool": [
+    {
+      "id": "t4c3144b6",
+      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tdd9d2cbe",
+      "title": "US signs trade deals with Vietnam and India at G20",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tac293eca",
+      "title": "Diplomacy and Trump branding collide at G20 summit",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t3b4612b2",
+      "title": "Hope and anguish as Indian miners remain trapped since Sunday",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tf25274d0",
+      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "te3779d8e",
+      "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t2a7bd4ee",
+      "title": "Guterres laments deepening conflict and division in farewell to United Nations",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t8225c3cd",
+      "title": "Judge throws out classified leak case against former FBI boss James Comey",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tabbc8622",
+      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tbd94ebfe",
+      "title": "First major redesign of euro banknotes revealed",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t0b8c3b82",
+      "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tb6dc26df",
+      "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t61733827",
+      "title": "Satellite images reveal scale of Serbia blast damage",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "teeb1d2a7",
+      "title": "'Some of them I do not like', Trump on G20 leaders",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t0001fefa",
+      "title": "Thousands dress up as Santa for annual Mexico City race",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t816bf634",
+      "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "td826c870",
+      "title": "How India became the world's 'protest capital'",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "te47c3eb3",
+      "title": "Will the Nvidia scandal help rival chip makers?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "td0fe525d",
+      "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "td73c8acf",
+      "title": "Dangerous AI incident could be weeks away, warns PM",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tc36e1a82",
+      "title": "UK must build more data centres to support AI, says ex-PM Blair",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t5dafe800",
+      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t8fce47d8",
+      "title": "Anthropic boss says 'we don't know how' AI models work",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t767ee64e",
+      "title": "Should India's bank customers be worried about their money?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t32cf8301",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "te1d97da8",
+      "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t938a5c5d",
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t62cefcf3",
+      "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t84f94299",
+      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t4320873f",
+      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+      "domain": "bbc.co.uk"
+    }
+  ]
+}
