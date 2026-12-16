@@ -1,0 +1,584 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T06:16:28.781Z",
+  "sourceSnapshotHash": "520afcaa98e6cd14",
+  "feeds": [
+    {
+      "feed": "ynet",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "ynetnews",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "haaretz",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "haaretz-en",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "toi",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "jpost",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "kan",
+      "ok": false,
+      "error": "HTTP 429"
+    },
+    {
+      "feed": "israelhayom",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "israelhayom-en",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "maariv",
+      "ok": true,
+      "items": 20,
+      "kept": 20
+    },
+    {
+      "feed": "walla",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "jta",
+      "ok": true,
+      "items": 20,
+      "kept": 20
+    },
+    {
+      "feed": "forward",
+      "ok": true,
+      "items": 20,
+      "kept": 20
+    },
+    {
+      "feed": "jns",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "reuters",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "ap",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "bbc-world",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "bbc-me",
+      "ok": true,
+      "items": 25,
+      "kept": 24
+    }
+  ],
+  "picks": [
+    {
+      "id": "tb6818de1",
+      "title": "Lebanon's last chance to become a country",
+      "url": "https://www.jns.org/analysis/lebanons-last-chance-to-become-a-country",
+      "source": "JNS",
+      "domain": "jns.org",
+      "feedId": "jns",
+      "tier": "curated",
+      "kind": "news",
+      "section": "religion",
+      "publishedAt": "2026-12-16T05:55:00.000Z",
+      "score": 1.182,
+      "keys": {
+        "religion": 1.5
+      }
+    },
+    {
+      "id": "t1f3c4d5b",
+      "title": "The Abraham Accords are taking root in Gaza-border soil",
+      "url": "https://www.jns.org/opinion/noam-bedein/the-abraham-accords-are-taking-root-in-gaza-border-soil",
+      "source": "JNS",
+      "domain": "jns.org",
+      "feedId": "jns",
+      "tier": "curated",
+      "kind": "news",
+      "section": "religion",
+      "publishedAt": "2026-12-16T05:30:00.000Z",
+      "score": 1.168,
+      "keys": {
+        "religion": 1.5
+      }
+    },
+    {
+      "id": "ta22add7d",
+      "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo",
+      "source": "BBC News",
+      "domain": "bbc.co.uk",
+      "feedId": "bbc-me",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-16T06:09:13.000Z",
+      "score": 1.156,
+      "keys": {
+        "politics": 1,
+        "world": 1.5
+      }
+    }
+  ],
+  "dropped": [
+    {
+      "id": "t97541664",
+      "feedId": "ynetnews",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tf2bb02a4",
+      "feedId": "ynetnews",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t33887959",
+      "feedId": "ynetnews",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tc8e3e2cf",
+      "feedId": "haaretz-en",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t14f26040",
+      "feedId": "haaretz-en",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t2a8d2c55",
+      "feedId": "haaretz-en",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t287d4d68",
+      "feedId": "toi",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t8d0599f7",
+      "feedId": "toi",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tb358c3bc",
+      "feedId": "toi",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t265905bc",
+      "feedId": "jpost",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t53784b80",
+      "feedId": "jpost",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t0e03acf6",
+      "feedId": "jpost",
+      "reason": "duplicate"
+    },
+    {
+      "id": "ta8a70b7d",
+      "feedId": "jpost",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tee7970e0",
+      "feedId": "israelhayom-en",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tc5dc50a7",
+      "feedId": "maariv",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tde5d5fc7",
+      "feedId": "walla",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t0bb72ee7",
+      "feedId": "walla",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tfc98cd2a",
+      "feedId": "jta",
+      "reason": "duplicate"
+    },
+    {
+      "id": "ta6c51dde",
+      "feedId": "forward",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t410aecbc",
+      "feedId": "forward",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t3ef53766",
+      "feedId": "forward",
+      "reason": "duplicate"
+    },
+    {
+      "id": "te3ea9196",
+      "feedId": "forward",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tf013f178",
+      "feedId": "forward",
+      "reason": "duplicate"
+    },
+    {
+      "id": "ta5cdcbe8",
+      "feedId": "forward",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tdf245c4e",
+      "feedId": "forward",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t2961a1b1",
+      "feedId": "forward",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t03196762",
+      "feedId": "forward",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t35eea1ae",
+      "feedId": "forward",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t3e329fae",
+      "feedId": "forward",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tf353bd84",
+      "feedId": "forward",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t59aeac4c",
+      "feedId": "jns",
+      "reason": "tragedy"
+    },
+    {
+      "id": "te474161c",
+      "feedId": "jns",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t4ff31ffd",
+      "feedId": "reuters",
+      "reason": "tragedy"
+    },
+    {
+      "id": "te43077c3",
+      "feedId": "reuters",
+      "reason": "duplicate"
+    },
+    {
+      "id": "te4006ede",
+      "feedId": "reuters",
+      "reason": "duplicate"
+    },
+    {
+      "id": "ta7fd4124",
+      "feedId": "reuters",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t4655d1eb",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t0b1f7c48",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t95105062",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t98a1a0d6",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t502ffb75",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t8366c190",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "te6a7cdb9",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t6719ae07",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t0f0c5838",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t0ac0e5c0",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tab3edf02",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tf441c716",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t7b4e92ec",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tc9a78785",
+      "feedId": "bbc-me",
+      "reason": "tragedy"
+    },
+    {
+      "id": "teb2c47c4",
+      "feedId": "bbc-me",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t638ef79e",
+      "feedId": "bbc-me",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t339982da",
+      "feedId": "bbc-me",
+      "reason": "tragedy"
+    }
+  ],
+  "pool": [
+    {
+      "id": "t9e348925",
+      "title": "בניסיון לעודד מרד בליכוד: החוק שישנה את כללי המשחק בכנסת",
+      "domain": "ynet.co.il"
+    },
+    {
+      "id": "tbfd68f5f",
+      "title": "השר לשעבר המקורב ללפיד מסמן את היעד הבא: \"אשמח מאוד להיות שגריר במרוקו\"",
+      "domain": "ynet.co.il"
+    },
+    {
+      "id": "tba0c528e",
+      "title": "הגשם יתחזק בלילה, חשש להצפות ושיטפונות - ומתי ההפוגה? | התחזית",
+      "domain": "ynet.co.il"
+    },
+    {
+      "id": "tb00d1c9b",
+      "title": "אחרי שנות הנתק עם נתניהו: מפת ההזדמנויות עם מדינות ערב - והמחיר",
+      "domain": "ynet.co.il"
+    },
+    {
+      "id": "t39f7c4d4",
+      "title": "נעלמות מהמרחב הציבורי: החיים של נשים תחת שלטון הטליבאן",
+      "domain": "ynet.co.il"
+    },
+    {
+      "id": "t90050ea2",
+      "title": "שניים נספו בשריפה בשרון; אש פרצה בבניין בקריית מוצקין, 11 נפגעו",
+      "domain": "ynet.co.il"
+    },
+    {
+      "id": "t09f07c2f",
+      "title": "סוכן הגירה מואשם ברצח מפגין, כשנה אחרי הירי שהסעיר את אמריקה: \"טראמפ אשם\"",
+      "domain": "ynet.co.il"
+    },
+    {
+      "id": "tf1d1336a",
+      "title": "כמה מהר תקבל טורקיה F-35, מה יכול לבלום אותה - ומה תעשה ישראל",
+      "domain": "ynet.co.il"
+    },
+    {
+      "id": "t3b2dfb60",
+      "title": "אובדן שליטה בירושלים: מחאה נגד הממשלה הפכה למסע ציד נגד ערבים",
+      "domain": "ynet.co.il"
+    },
+    {
+      "id": "t01146a26",
+      "title": "מחלוקת לשם שמיים",
+      "domain": "ynet.co.il"
+    },
+    {
+      "id": "t586a8b4d",
+      "title": "מכתב לשרת החינוך החדשה",
+      "domain": "ynet.co.il"
+    },
+    {
+      "id": "tc50f75f6",
+      "title": "תמרורי אזהרה בדרך לאמת",
+      "domain": "ynet.co.il"
+    },
+    {
+      "id": "t770db7d0",
+      "title": "אין מקום לגזענות",
+      "domain": "ynet.co.il"
+    },
+    {
+      "id": "td233508e",
+      "title": "הכוכב חוזר למסלולו",
+      "domain": "ynet.co.il"
+    },
+    {
+      "id": "t4e7572b5",
+      "title": "העת לתפיסת ביטחון חדשה",
+      "domain": "ynet.co.il"
+    },
+    {
+      "id": "t1ebc4db9",
+      "title": "\"איש המפתח\" של האמריקנים בישראל - ובליץ הפגישות עם בכירים במועצת טראמפ",
+      "domain": "ynet.co.il"
+    },
+    {
+      "id": "t9bd66a46",
+      "title": "איזנקוט בוחן את אבטחת משפחת נתניהו, רה\"מ לשעבר: \"יישא באחריות למותנו\"",
+      "domain": "ynet.co.il"
+    },
+    {
+      "id": "t74f58c2c",
+      "title": "נאשם באיומים על ח\"כים ואשת תקשורת: \"פתחתי ארגון של ציידי ביביסטים\"",
+      "domain": "ynet.co.il"
+    },
+    {
+      "id": "t6849b389",
+      "title": "המהלך של ליברמן שנבלם בקו אדום בצבא: \"הוא עשה בדיוק מה שכ\"ץ עשה לפניו\"",
+      "domain": "ynet.co.il"
+    },
+    {
+      "id": "t855a3cd6",
+      "title": "הקבינט כונס לראשונה: עסק בכל הזירות, השרים קיבלו סקירות עומק על איראן",
+      "domain": "ynet.co.il"
+    },
+    {
+      "id": "tbd158731",
+      "title": "הוגדר כ\"אחד המשמעותיים\", 1.4 ק\"מ בתוך הר: היעד המבוצר שהותקף בעומק לבנון",
+      "domain": "ynet.co.il"
+    },
+    {
+      "id": "t70a8389b",
+      "title": "אחרי יותר מ-3 שנים: היערכות להענקת עיטורים למאות שוטרים על גבורתם ב-7/10",
+      "domain": "ynet.co.il"
+    },
+    {
+      "id": "t3327eb43",
+      "title": "הלוחם תקף שוטר באלימות קשה - ובוטלה הרשעתו: \"התעלמו משירותו הצבאי המשמעותי\"",
+      "domain": "ynet.co.il"
+    },
+    {
+      "id": "t05769012",
+      "title": "השראה משיקגו, ניסיונות שוד בתל אביב: הנערים שמטילים אימה ליד התיכון היוקרתי",
+      "domain": "ynet.co.il"
+    },
+    {
+      "id": "t5eb6a5d8",
+      "title": "עסקת השבויים הענקית - והמזכר האירופי שהודלף: \"טראמפ לא ברווז צולע, הוא Angry Bird\"",
+      "domain": "ynet.co.il"
+    },
+    {
+      "id": "tec38e5e8",
+      "title": "Eisenkot’s first survival test: Pass Israel’s state budget or face new elections",
+      "domain": "ynetnews.com"
+    },
+    {
+      "id": "tee6afca2",
+      "title": "Jerusalem tower fire: Investigators probe suspected arson after flammable material found",
+      "domain": "ynetnews.com"
+    },
+    {
+      "id": "t7fef4bc2",
+      "title": "Zineb Bentahila: The Abraham Accords veteran tasked with strengthening Israel-Morocco ties",
+      "domain": "ynetnews.com"
+    },
+    {
+      "id": "t2199f19f",
+      "title": "New bill seeks to bar draft dodgers from Security Cabinet, risking rift with ultra-Orthodox",
+      "domain": "ynetnews.com"
+    },
+    {
+      "id": "tb78aeb1a",
+      "title": "Knesset repeals law weakening attorney general as new government dismantles Netanyahu’s judicial reform",
+      "domain": "ynetnews.com"
+    }
+  ]
+}
