@@ -1,0 +1,390 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T05:46:39.511Z",
+  "sourceSnapshotHash": "510a2386937e2f26",
+  "feeds": [
+    {
+      "feed": "bbc-world",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "bbc-tech",
+      "ok": true,
+      "items": 21,
+      "kept": 20
+    },
+    {
+      "feed": "bbc-science",
+      "ok": true,
+      "items": 25,
+      "kept": 16
+    },
+    {
+      "feed": "bbc-culture",
+      "ok": true,
+      "items": 16,
+      "kept": 13
+    },
+    {
+      "feed": "bbc-sport",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "ap",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "verge",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "hn",
+      "ok": true,
+      "items": 20,
+      "kept": 20
+    },
+    {
+      "feed": "google-trends",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "reddit-popular",
+      "ok": false,
+      "error": "HTTP 403"
+    }
+  ],
+  "picks": [
+    {
+      "id": "t014a7838",
+      "title": "Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation",
+      "url": "https://apnews.com/article/trump-g20-energy-production-ai-352bf4ae9f84a5f7ffdd1d71f727cd84",
+      "source": "AP News",
+      "domain": "apnews.com",
+      "feedId": "ap",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-16T05:17:00.000Z",
+      "score": 1.103,
+      "keys": {
+        "tech": 1,
+        "politics": 1,
+        "world": 1.5
+      }
+    },
+    {
+      "id": "tb6f15561",
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
+      "source": "BBC News",
+      "domain": "bbc.co.uk",
+      "feedId": "bbc-world",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-16T04:49:00.000Z",
+      "score": 1.039,
+      "keys": {
+        "politics": 1,
+        "world": 1.5
+      }
+    },
+    {
+      "id": "tfddac0eb",
+      "title": "Ohio Democrat Sherrod Brown sworn into office, cutting the GOP's Senate majority in final days",
+      "url": "https://apnews.com/article/sherrod-brown-senate-ohio-democrat-swearing-cee68a4b5540231a0a638b25836010cf",
+      "source": "AP News",
+      "domain": "apnews.com",
+      "feedId": "ap",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-15T23:14:00.000Z",
+      "score": 0.956,
+      "keys": {
+        "politics": 1,
+        "economy": 1,
+        "world": 1.5
+      }
+    }
+  ],
+  "dropped": [
+    {
+      "id": "t8366c190",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "te6a7cdb9",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t6719ae07",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t0f0c5838",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t0ac0e5c0",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tab3edf02",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tf441c716",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t7b4e92ec",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t432035bb",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t7c798981",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t9390548d",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tb9512f08",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tc9198c66",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t10136600",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t90cf81c4",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t28dabc72",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t2f293fa3",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t7d4c338f",
+      "feedId": "bbc-sport",
+      "reason": "nsfw"
+    },
+    {
+      "id": "te3465c93",
+      "feedId": "bbc-sport",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t4655d1eb",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t0b1f7c48",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t98a1a0d6",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t502ffb75",
+      "feedId": "ap",
+      "reason": "tragedy"
+    }
+  ],
+  "pool": [
+    {
+      "id": "tb6f15561",
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t70833719",
+      "title": "G20 exposes rifts between Trump and allies on Russia",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t47d59e7b",
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "ta5a7b7b9",
+      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tc9688abe",
+      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t1cdf082f",
+      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t71b6b397",
+      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t64405c90",
+      "title": "Israel and EU's top diplomats promise to repair strained relations",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tdb785639",
+      "title": "Oklahoma town reels after police force quits following violent traffic stop",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t5b4d885d",
+      "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "ta144fd95",
+      "title": "Belgium confirms raids on houses linked to DR Congo president",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t31465552",
+      "title": "Venezuela pardons more than 1,000 people detained over political protests",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t44511476",
+      "title": "US star Dionne Warwick, 86, announces retirement from performing",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "te3779d8e",
+      "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tb5d7dd1e",
+      "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "teeb1d2a7",
+      "title": "'Some of them I do not like': Trump on G20 leaders",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tac293eca",
+      "title": "Diplomacy and Trump branding collide at G20 summit",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "ta42a4866",
+      "title": "Watch: Trying out South Korea's free official AI chatbot",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "teab077f4",
+      "title": "Tesla's self-driving system approved for whole of EU",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "td73c8acf",
+      "title": "Dangerous AI incident could be weeks away, warns PM",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t02398858",
+      "title": "Karan Johar on ending 'Koffee', single parenting and AI",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "te47c3eb3",
+      "title": "Will the Nvidia scandal help rival chip makers?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tc36e1a82",
+      "title": "UK must build more data centres to support AI, says ex-PM Blair",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t5dafe800",
+      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t8fce47d8",
+      "title": "Anthropic boss says 'we don't know how' AI models work",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t767ee64e",
+      "title": "Should India's bank customers be worried about their money?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t32cf8301",
+      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "te1d97da8",
+      "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t938a5c5d",
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t365e03d1",
+      "title": "Tech Life",
+      "domain": "bbc.co.uk"
+    }
+  ]
+}
