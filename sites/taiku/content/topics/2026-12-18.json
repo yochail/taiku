@@ -1,0 +1,384 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T17:34:25.358Z",
+  "sourceSnapshotHash": "2f87453917cbda9d",
+  "feeds": [
+    {
+      "feed": "bbc-world",
+      "ok": true,
+      "items": 21,
+      "kept": 21
+    },
+    {
+      "feed": "bbc-tech",
+      "ok": true,
+      "items": 21,
+      "kept": 19
+    },
+    {
+      "feed": "bbc-science",
+      "ok": true,
+      "items": 25,
+      "kept": 20
+    },
+    {
+      "feed": "bbc-culture",
+      "ok": true,
+      "items": 20,
+      "kept": 17
+    },
+    {
+      "feed": "bbc-sport",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "ap",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "verge",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "hn",
+      "ok": true,
+      "items": 20,
+      "kept": 20
+    },
+    {
+      "feed": "google-trends",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "reddit-popular",
+      "ok": false,
+      "error": "HTTP 403"
+    }
+  ],
+  "picks": [
+    {
+      "id": "t2d26f8b1",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
+      "source": "BBC News",
+      "domain": "bbc.co.uk",
+      "feedId": "bbc-world",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-18T15:16:26.000Z",
+      "score": 1.071,
+      "keys": {
+        "economy": 1,
+        "politics": 1,
+        "world": 1.5
+      }
+    },
+    {
+      "id": "tfb97bd5a",
+      "title": "German states back commission to assess possible ban on far-right AfD",
+      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o",
+      "source": "BBC News",
+      "domain": "bbc.co.uk",
+      "feedId": "bbc-world",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-18T15:51:58.000Z",
+      "score": 1.013,
+      "keys": {
+        "politics": 1,
+        "world": 1.5
+      }
+    },
+    {
+      "id": "t7d4d9ecd",
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "source": "The Verge",
+      "domain": "theverge.com",
+      "feedId": "verge",
+      "tier": "curated",
+      "kind": "news",
+      "section": "tech",
+      "publishedAt": "2026-12-18T13:00:03.000Z",
+      "score": 0.994,
+      "keys": {
+        "science": 1,
+        "tech": 1.5
+      }
+    }
+  ],
+  "dropped": [
+    {
+      "id": "t94fa8972",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t226078ce",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t7b45702b",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t3f20be1d",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t88041a91",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t432035bb",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t7c798981",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t9390548d",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tb9512f08",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tc9198c66",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t10136600",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t6737172e",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t0055428e",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "td2123912",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tebbed4c5",
+      "feedId": "bbc-sport",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tb4540e52",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tb00df7c7",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t2b67ebb2",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "td5c28046",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tc1b79f04",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t8d09cdae",
+      "feedId": "hn",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t425a6581",
+      "feedId": "google-trends",
+      "reason": "duplicate"
+    }
+  ],
+  "pool": [
+    {
+      "id": "t2d26f8b1",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tfb97bd5a",
+      "title": "German states back commission to assess possible ban on far-right AfD",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tdb550b63",
+      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tb8286070",
+      "title": "US man who faced nine execution dates told by judge he can walk free from court",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t97eb9b3e",
+      "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t9491f102",
+      "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tc33a93f7",
+      "title": "Roger becomes first chimp to get pacemaker, sanctuary says",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tc0fe7ea9",
+      "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tf3fa45e0",
+      "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "td818ed34",
+      "title": "Watch: Why is the US population growing at its lowest rate in history?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t33d25f3a",
+      "title": "Two catchy songs, one familiar tune and a $10m dispute",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t6620f4da",
+      "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t5957b0a2",
+      "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tdf932a11",
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t15b285c5",
+      "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tb6c5702e",
+      "title": "Amazon versus Walmart – the race for faster delivery",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t7a537989",
+      "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t3cec4ca3",
+      "title": "007 will return - James Bond game sequel revealed to be in the works",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "taa6cdfdc",
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t7fdc2c01",
+      "title": "Crypto thefts soar past $9bn to new high, researchers say",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tf1201b9b",
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t0a04c408",
+      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t989edad3",
+      "title": "England's esports team crowned champions of Europe",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "ta0b74455",
+      "title": "A company has been hacked and my data has been stolen - what should I do?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t5fa57e02",
+      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t88a9fdf0",
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tfce018ad",
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tdfb33e12",
+      "title": "Tech Life",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t45200a65",
+      "title": "Tech Now",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t62592cb0",
+      "title": "Ursid meteor shower to light up the night sky this week",
+      "domain": "bbc.co.uk"
+    }
+  ]
+}
