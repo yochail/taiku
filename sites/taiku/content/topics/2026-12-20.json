@@ -1,0 +1,380 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T17:04:59.392Z",
+  "sourceSnapshotHash": "308aea8274c32f26",
+  "feeds": [
+    {
+      "feed": "bbc-world",
+      "ok": true,
+      "items": 22,
+      "kept": 22
+    },
+    {
+      "feed": "bbc-tech",
+      "ok": true,
+      "items": 21,
+      "kept": 20
+    },
+    {
+      "feed": "bbc-science",
+      "ok": true,
+      "items": 25,
+      "kept": 20
+    },
+    {
+      "feed": "bbc-culture",
+      "ok": true,
+      "items": 25,
+      "kept": 23
+    },
+    {
+      "feed": "bbc-sport",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "ap",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "verge",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "hn",
+      "ok": true,
+      "items": 20,
+      "kept": 20
+    },
+    {
+      "feed": "google-trends",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "reddit-popular",
+      "ok": false,
+      "error": "HTTP 403"
+    }
+  ],
+  "picks": [
+    {
+      "id": "td11b8634",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
+      "source": "BBC News",
+      "domain": "bbc.co.uk",
+      "feedId": "bbc-world",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-20T15:59:49.000Z",
+      "score": 1.034,
+      "keys": {
+        "politics": 1,
+        "world": 1.5
+      }
+    },
+    {
+      "id": "t90244664",
+      "title": "Brutal job market hits Black women hardest, with long-term unemployment soaring",
+      "url": "https://apnews.com/article/black-unemployment-rate-women-labor-participation-52e96d31f86d4c7f5c6c255a098a05d3",
+      "source": "AP News",
+      "domain": "apnews.com",
+      "feedId": "ap",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-20T14:00:00.000Z",
+      "score": 1.021,
+      "keys": {
+        "economy": 2,
+        "politics": 1,
+        "world": 1.5
+      }
+    },
+    {
+      "id": "t736da2ba",
+      "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and Russia ceasefire in Ukraine",
+      "url": "https://apnews.com/article/vatican-russia-ukraine-cuba-migration-f33bf3ab8b3c7c2524795e94ae2dfa36",
+      "source": "AP News",
+      "domain": "apnews.com",
+      "feedId": "ap",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-20T12:04:00.000Z",
+      "score": 0.943,
+      "keys": {
+        "world": 2.5,
+        "religion": 1,
+        "politics": 1
+      }
+    }
+  ],
+  "dropped": [
+    {
+      "id": "t47f6e141",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t15308f24",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t9b9e130d",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t165ba83e",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t432035bb",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t7c798981",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t9390548d",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t45200a65",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tb9512f08",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tc9198c66",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t6737172e",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t3f20be1d",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t94fa8972",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "td2123912",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t5771eba5",
+      "feedId": "bbc-sport",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tb7c6917d",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tfb269bdd",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tba470b3f",
+      "feedId": "ap",
+      "reason": "nsfw"
+    },
+    {
+      "id": "td976f87c",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "td6be1143",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t21044971",
+      "feedId": "ap",
+      "reason": "tragedy"
+    }
+  ],
+  "pool": [
+    {
+      "id": "td11b8634",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t69f63245",
+      "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t569c014d",
+      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "te845eefc",
+      "title": "Iran bans sale of GTA 6 over violence and nudity",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t44705d05",
+      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t79827c71",
+      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "td21d3164",
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tca1bb0eb",
+      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t1c507ec7",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t51712db9",
+      "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tbc1b335f",
+      "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tc0fe7ea9",
+      "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tf3fa45e0",
+      "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "td818ed34",
+      "title": "Watch: Why is the US population growing at its lowest rate in history?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tc52315d5",
+      "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t07ecc2fb",
+      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tb30eb18d",
+      "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t0fd64374",
+      "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "ta800de33",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t3cec4ca3",
+      "title": "007 will return - James Bond game sequel revealed to be in the works",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tdf932a11",
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t7a537989",
+      "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "taa6cdfdc",
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t7fdc2c01",
+      "title": "Crypto thefts soar past $9bn to new high, researchers say",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tb6c5702e",
+      "title": "Amazon versus Walmart – the race for faster delivery",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tf1201b9b",
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t0a04c408",
+      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t989edad3",
+      "title": "England's esports team crowned champions of Europe",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "ta0b74455",
+      "title": "A company has been hacked and my data has been stolen - what should I do?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t5fa57e02",
+      "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+      "domain": "bbc.co.uk"
+    }
+  ]
+}
