@@ -1,0 +1,399 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T20:57:53.797Z",
+  "sourceSnapshotHash": "9a6756aed9905334",
+  "feeds": [
+    {
+      "feed": "bbc-world",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "bbc-tech",
+      "ok": true,
+      "items": 21,
+      "kept": 19
+    },
+    {
+      "feed": "bbc-science",
+      "ok": true,
+      "items": 25,
+      "kept": 19
+    },
+    {
+      "feed": "bbc-culture",
+      "ok": true,
+      "items": 18,
+      "kept": 14
+    },
+    {
+      "feed": "bbc-sport",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "ap",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "verge",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "hn",
+      "ok": true,
+      "items": 20,
+      "kept": 20
+    },
+    {
+      "feed": "google-trends",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "reddit-popular",
+      "ok": false,
+      "error": "HTTP 403"
+    }
+  ],
+  "picks": [
+    {
+      "id": "tbb975357",
+      "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+      "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+      "source": "The Verge",
+      "domain": "theverge.com",
+      "feedId": "verge",
+      "tier": "curated",
+      "kind": "news",
+      "section": "tech",
+      "publishedAt": "2026-12-21T20:50:41.000Z",
+      "score": 1.125,
+      "keys": {
+        "science": 1,
+        "tech": 1.5
+      }
+    },
+    {
+      "id": "t48563e6c",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "source": "The Verge",
+      "domain": "theverge.com",
+      "feedId": "verge",
+      "tier": "curated",
+      "kind": "news",
+      "section": "tech",
+      "publishedAt": "2026-12-21T20:35:21.000Z",
+      "score": 1.066,
+      "keys": {
+        "tech": 2.5,
+        "science": 1
+      }
+    },
+    {
+      "id": "t440ab19c",
+      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo",
+      "source": "BBC News",
+      "domain": "bbc.co.uk",
+      "feedId": "bbc-world",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-21T19:12:03.000Z",
+      "score": 1.056,
+      "keys": {
+        "science": 1,
+        "religion": 1,
+        "world": 1.5
+      }
+    }
+  ],
+  "dropped": [
+    {
+      "id": "t84ac32bd",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t98141545",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tbc570193",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t47f6e141",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t9e28fee0",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t3f269e27",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t85d9a50d",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t0c2090b9",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "td86efac8",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t165ba83e",
+      "feedId": "bbc-tech",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t432035bb",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t7c798981",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t9390548d",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t45200a65",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tb9512f08",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tc9198c66",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t6737172e",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t3f20be1d",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t8a8fc9ae",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t7b3ad2c1",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t548b18a2",
+      "feedId": "ap",
+      "reason": "nsfw"
+    },
+    {
+      "id": "t288b1b66",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t1b5ed535",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t3c5efea1",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t75ef072b",
+      "feedId": "ap",
+      "reason": "tragedy"
+    }
+  ],
+  "pool": [
+    {
+      "id": "taba70818",
+      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t97a477f0",
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t4225acd8",
+      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "te45ea491",
+      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t2fb339f5",
+      "title": "Greenland's PM says plan made in case he was seized by US",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t3e05ce0a",
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t250980fb",
+      "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t34b998e5",
+      "title": "One Piece, Naruto and Bleach creators reveal updates at Jump Festa 2027",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t440ab19c",
+      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "td11b8634",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t6d596e98",
+      "title": "Equatorial Guinea president's son freed after repaying money for plane sale",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t4b03c78d",
+      "title": "China detains 60 people in diseased pork scandal",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t743f98ac",
+      "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t33e004eb",
+      "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tfe205cfc",
+      "title": "Storm to cause 'problems with Christmas travel' in the US",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tf9a32893",
+      "title": "'Dunesday' helps smash US box office record with $465m weekend",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t71eb55cc",
+      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "ta800de33",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t3cec4ca3",
+      "title": "007 will return - James Bond game sequel revealed to be in the works",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tdf932a11",
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t7a537989",
+      "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "taa6cdfdc",
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t7fdc2c01",
+      "title": "Crypto thefts soar past $9bn to new high, researchers say",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tb6c5702e",
+      "title": "Amazon versus Walmart – the race for faster delivery",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tf1201b9b",
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t0a04c408",
+      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tdfb33e12",
+      "title": "Tech Life",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "taa5f4ee6",
+      "title": "Tech Now",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t5b6d0e71",
+      "title": "Winter storm threatens holiday travel in US",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t1af79550",
+      "title": "How to spot the peak of the Ursid meteor shower this week",
+      "domain": "bbc.co.uk"
+    }
+  ]
+}
