@@ -1,0 +1,398 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T19:00:38.338Z",
+  "sourceSnapshotHash": "82724700af195826",
+  "feeds": [
+    {
+      "feed": "bbc-world",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "bbc-tech",
+      "ok": true,
+      "items": 21,
+      "kept": 19
+    },
+    {
+      "feed": "bbc-science",
+      "ok": true,
+      "items": 25,
+      "kept": 18
+    },
+    {
+      "feed": "bbc-culture",
+      "ok": true,
+      "items": 16,
+      "kept": 16
+    },
+    {
+      "feed": "bbc-sport",
+      "ok": true,
+      "items": 25,
+      "kept": 24
+    },
+    {
+      "feed": "ap",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "verge",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "hn",
+      "ok": true,
+      "items": 20,
+      "kept": 20
+    },
+    {
+      "feed": "google-trends",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "reddit-popular",
+      "ok": false,
+      "error": "HTTP 403"
+    }
+  ],
+  "picks": [
+    {
+      "id": "tcc091239",
+      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo",
+      "source": "BBC News",
+      "domain": "bbc.co.uk",
+      "feedId": "bbc-world",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-22T18:59:35.000Z",
+      "score": 1.058,
+      "keys": {
+        "politics": 1,
+        "world": 1.5
+      }
+    },
+    {
+      "id": "tc7179568",
+      "title": "Trump says his library foundation is buying Red Cross headquarters for White House expansion project",
+      "url": "https://apnews.com/article/trump-library-red-cross-headquarters-sale-27a6939aa3258be9dc492d9846bba645",
+      "source": "AP News",
+      "domain": "apnews.com",
+      "feedId": "ap",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-22T18:13:00.000Z",
+      "score": 1.036,
+      "keys": {
+        "politics": 1,
+        "world": 1.5
+      }
+    },
+    {
+      "id": "t55c0addd",
+      "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o",
+      "source": "BBC News",
+      "domain": "bbc.co.uk",
+      "feedId": "bbc-world",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-22T18:05:19.000Z",
+      "score": 1.032,
+      "keys": {
+        "politics": 1,
+        "world": 1.5
+      }
+    }
+  ],
+  "dropped": [
+    {
+      "id": "t58db67c5",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "te913936e",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t28153fed",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tef4da0e1",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t1f93f831",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tb5978ae9",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t165ba83e",
+      "feedId": "bbc-tech",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t432035bb",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t7c798981",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t9390548d",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t45200a65",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tb9512f08",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tc9198c66",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tc80e0f56",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t3f269e27",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t2ffc5f81",
+      "feedId": "bbc-science",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t98141545",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t9e28fee0",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t7b3ad2c1",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t1b5ed535",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t548b18a2",
+      "feedId": "ap",
+      "reason": "nsfw"
+    },
+    {
+      "id": "t75ef072b",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t3c5efea1",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tff87d4fe",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t49736c2e",
+      "feedId": "verge",
+      "reason": "tragedy"
+    }
+  ],
+  "pool": [
+    {
+      "id": "t65b982e4",
+      "title": "China and EU criticise US move to restrict AI chip exports",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t0a1681d1",
+      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t09478b04",
+      "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t080955da",
+      "title": "India bans foreigners from joining anti-government protests",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t55c0addd",
+      "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t38268246",
+      "title": "Singapore jails man who punched passenger for reclining seat on flight",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tcc091239",
+      "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tfec9b71b",
+      "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t8699d59e",
+      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "td9fa4b37",
+      "title": "Beirut port blast judge issues new arrest warrants for former senior officials",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tf05ab483",
+      "title": "Inside the fight to stop Ebola spreading in DR Congo",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t8d2d187a",
+      "title": "SpaceX successfully catches booster after Starship rocket launch",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tefe5f5f7",
+      "title": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t6a4cdedb",
+      "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t7616b043",
+      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t51712db9",
+      "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tbc1b335f",
+      "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t97939bf3",
+      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t493f4e7a",
+      "title": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t12fea5c2",
+      "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t3e05ce0a",
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t71eb55cc",
+      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t97a477f0",
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "ta800de33",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t3cec4ca3",
+      "title": "007 will return - James Bond game sequel revealed to be in the works",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tdf932a11",
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t7a537989",
+      "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "taa6cdfdc",
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t7fdc2c01",
+      "title": "Crypto thefts soar past $9bn to new high, researchers say",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tdfb33e12",
+      "title": "Tech Life",
+      "domain": "bbc.co.uk"
+    }
+  ]
+}
