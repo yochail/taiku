@@ -1,0 +1,390 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T18:52:40.697Z",
+  "sourceSnapshotHash": "fc39f812d5c8c59f",
+  "feeds": [
+    {
+      "feed": "bbc-world",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "bbc-tech",
+      "ok": true,
+      "items": 21,
+      "kept": 20
+    },
+    {
+      "feed": "bbc-science",
+      "ok": true,
+      "items": 25,
+      "kept": 17
+    },
+    {
+      "feed": "bbc-culture",
+      "ok": true,
+      "items": 23,
+      "kept": 21
+    },
+    {
+      "feed": "bbc-sport",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "ap",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "verge",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "hn",
+      "ok": true,
+      "items": 20,
+      "kept": 20
+    },
+    {
+      "feed": "google-trends",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "reddit-popular",
+      "ok": false,
+      "error": "HTTP 403"
+    }
+  ],
+  "picks": [
+    {
+      "id": "t51e690a4",
+      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero",
+      "source": "BBC News",
+      "domain": "bbc.co.uk",
+      "feedId": "bbc-world",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-23T16:56:28.000Z",
+      "score": 1.08,
+      "keys": {
+        "politics": 1,
+        "economy": 1,
+        "world": 1.5
+      }
+    },
+    {
+      "id": "tbca8baf2",
+      "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off",
+      "url": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
+      "source": "The Verge",
+      "domain": "theverge.com",
+      "feedId": "verge",
+      "tier": "curated",
+      "kind": "news",
+      "section": "tech",
+      "publishedAt": "2026-12-23T18:42:25.000Z",
+      "score": 1.041,
+      "keys": {
+        "culture": 1,
+        "tech": 1.5
+      }
+    },
+    {
+      "id": "t6b73adb1",
+      "title": "Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target",
+      "url": "https://apnews.com/article/consumer-spending-inflation-tariff-layoffs-0024a851f47057354a90936febbffbc7",
+      "source": "AP News",
+      "domain": "apnews.com",
+      "feedId": "ap",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-23T14:52:00.000Z",
+      "score": 1.02,
+      "keys": {
+        "economy": 1,
+        "politics": 1,
+        "world": 1.5
+      }
+    }
+  ],
+  "dropped": [
+    {
+      "id": "tbdba9408",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t39f879d5",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tc80e0f56",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t0d2644f1",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tb5978ae9",
+      "feedId": "bbc-tech",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t165ba83e",
+      "feedId": "bbc-tech",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tdfb33e12",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t432035bb",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t7c798981",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t45200a65",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tb9512f08",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tc9198c66",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tf4d6fd28",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t98141545",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tb1180691",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t900c6108",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t25e76a53",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tebdec824",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tdbe9306e",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tc1ae0788",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t89dcf2ec",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t4207602e",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t1b674748",
+      "feedId": "hn",
+      "reason": "tragedy"
+    }
+  ],
+  "pool": [
+    {
+      "id": "t51e690a4",
+      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t4b44870a",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tb59deb6a",
+      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t8eaa8d12",
+      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tc028a66f",
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t846b9b96",
+      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tcc091239",
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t9afc3624",
+      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t2a2daf62",
+      "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tfe7bc87e",
+      "title": "SpaceX makes historic double catch of Starship rocket",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t5bc2c3f2",
+      "title": "Somalia's national airline is back, but for how long can it stay airborne?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t3213835c",
+      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t0a1681d1",
+      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t09478b04",
+      "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t3c3e1f9c",
+      "title": "What we know about Ukraine's new ballistic missile",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t080955da",
+      "title": "India bans foreigners from joining anti-government protests",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t0c157e74",
+      "title": "Inside Trump's $25m deal to buy American Red Cross building",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tf05ab483",
+      "title": "Inside the fight to stop Ebola spreading in DR Congo",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tdd890b3a",
+      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t86d8fe66",
+      "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t97939bf3",
+      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tfa92e495",
+      "title": "Why new US chip controls will be all but impossible to enforce",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t1427da06",
+      "title": "Why TV prices are beating inflation",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t12fea5c2",
+      "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tfec9b71b",
+      "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t3e05ce0a",
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t71eb55cc",
+      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t97a477f0",
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "ta800de33",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t3cec4ca3",
+      "title": "007 will return - James Bond game sequel revealed to be in the works",
+      "domain": "bbc.co.uk"
+    }
+  ]
+}
