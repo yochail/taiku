@@ -1,0 +1,390 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T18:32:20.806Z",
+  "sourceSnapshotHash": "dde3bde99013afbd",
+  "feeds": [
+    {
+      "feed": "bbc-world",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "bbc-tech",
+      "ok": true,
+      "items": 21,
+      "kept": 18
+    },
+    {
+      "feed": "bbc-science",
+      "ok": true,
+      "items": 25,
+      "kept": 20
+    },
+    {
+      "feed": "bbc-culture",
+      "ok": true,
+      "items": 19,
+      "kept": 18
+    },
+    {
+      "feed": "bbc-sport",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "ap",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "verge",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "hn",
+      "ok": true,
+      "items": 20,
+      "kept": 20
+    },
+    {
+      "feed": "google-trends",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "reddit-popular",
+      "ok": false,
+      "error": "HTTP 403"
+    }
+  ],
+  "picks": [
+    {
+      "id": "t1aeb470f",
+      "title": "Musicians' emotional tribute to Glen Hansard at Christmas Eve busk",
+      "url": "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo",
+      "source": "BBC News",
+      "domain": "bbc.co.uk",
+      "feedId": "bbc-culture",
+      "tier": "curated",
+      "kind": "news",
+      "section": "culture",
+      "publishedAt": "2026-12-24T18:18:43.000Z",
+      "score": 1.09,
+      "keys": {
+        "religion": 1,
+        "culture": 1.5
+      }
+    },
+    {
+      "id": "t256d38d1",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
+      "source": "BBC News",
+      "domain": "bbc.co.uk",
+      "feedId": "bbc-world",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-24T16:40:54.000Z",
+      "score": 1.06,
+      "keys": {
+        "tech": 1,
+        "politics": 1,
+        "world": 1.5
+      }
+    },
+    {
+      "id": "t32d05eec",
+      "title": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
+      "url": "https://apnews.com/article/netherlands-meta-glasses-ban-18dbbeb3bfd5f4401945d70ae9c43b5f",
+      "source": "AP News",
+      "domain": "apnews.com",
+      "feedId": "ap",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-24T15:31:00.000Z",
+      "score": 1.026,
+      "keys": {
+        "tech": 1,
+        "politics": 1,
+        "world": 1.5
+      }
+    }
+  ],
+  "dropped": [
+    {
+      "id": "t419a0329",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t5fdf17f0",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tf478b6dd",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t14406532",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t39f879d5",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tb5978ae9",
+      "feedId": "bbc-tech",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t165ba83e",
+      "feedId": "bbc-tech",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tdfb33e12",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t432035bb",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t7c798981",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t45200a65",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tb9512f08",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tc9198c66",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tc80e0f56",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t1a4765ba",
+      "feedId": "ap",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t6a7dfed1",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tebdec824",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t900c6108",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tf623b748",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tf9887dd2",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t57d72bfa",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t3a7ea81b",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t029e6889",
+      "feedId": "google-trends",
+      "reason": "tragedy"
+    }
+  ],
+  "pool": [
+    {
+      "id": "t7de0c7b9",
+      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t8337105d",
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t0d52ab5b",
+      "title": "Belgium's king uses Christmas message to call for end to political crisis",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t256d38d1",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t8763110b",
+      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t2da649ad",
+      "title": "Australian mainland set for first white Christmas in 20 years",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tf99aebde",
+      "title": "US and China agree to extend trade truce by six months",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "td0bb6c53",
+      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t4b44870a",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t8eaa8d12",
+      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tb59deb6a",
+      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t3df4ce7e",
+      "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tda5c270e",
+      "title": "Why talk of US military action against Cuba is growing",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t3bc125a8",
+      "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tb535a537",
+      "title": "Watch: Santa's many faces and festivities around the world",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t7ba56915",
+      "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t83c34a63",
+      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t034e46da",
+      "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t18d8af7b",
+      "title": "The doctor taking on India's healthcare giants to save children",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tdd890b3a",
+      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tfa92e495",
+      "title": "Why new US chip controls will be all but impossible to enforce",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t1427da06",
+      "title": "Why TV prices are beating inflation",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t12fea5c2",
+      "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tfec9b71b",
+      "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t3e05ce0a",
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t71eb55cc",
+      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t97a477f0",
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "ta800de33",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t1d7dfe18",
+      "title": "Tech Life",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "taa5f4ee6",
+      "title": "Tech Now",
+      "domain": "bbc.co.uk"
+    }
+  ]
+}
