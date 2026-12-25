@@ -1,0 +1,381 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T18:34:19.240Z",
+  "sourceSnapshotHash": "244a955d6cb73410",
+  "feeds": [
+    {
+      "feed": "bbc-world",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "bbc-tech",
+      "ok": true,
+      "items": 21,
+      "kept": 19
+    },
+    {
+      "feed": "bbc-science",
+      "ok": true,
+      "items": 25,
+      "kept": 15
+    },
+    {
+      "feed": "bbc-culture",
+      "ok": true,
+      "items": 20,
+      "kept": 20
+    },
+    {
+      "feed": "bbc-sport",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "ap",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "verge",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "hn",
+      "ok": true,
+      "items": 20,
+      "kept": 20
+    },
+    {
+      "feed": "google-trends",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "reddit-popular",
+      "ok": false,
+      "error": "HTTP 403"
+    }
+  ],
+  "picks": [
+    {
+      "id": "t35d367a4",
+      "title": "Harry Potter fans and critics give their verdicts on new TV show",
+      "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo",
+      "source": "BBC News",
+      "domain": "bbc.co.uk",
+      "feedId": "bbc-culture",
+      "tier": "curated",
+      "kind": "news",
+      "section": "culture",
+      "publishedAt": "2026-12-25T17:42:42.000Z",
+      "score": 1.085,
+      "keys": {
+        "memes": 0.7,
+        "culture": 1.5
+      }
+    },
+    {
+      "id": "tca6d4edb",
+      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
+      "source": "BBC News",
+      "domain": "bbc.co.uk",
+      "feedId": "bbc-world",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-25T17:30:13.000Z",
+      "score": 1.08,
+      "keys": {
+        "science": 1,
+        "religion": 1,
+        "world": 1.5
+      }
+    },
+    {
+      "id": "t997b4981",
+      "title": "China warns of global economic chaos over US chip law",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+      "source": "BBC News",
+      "domain": "bbc.co.uk",
+      "feedId": "bbc-world",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-25T14:01:20.000Z",
+      "score": 1.061,
+      "keys": {
+        "tech": 1,
+        "economy": 1,
+        "politics": 1,
+        "world": 1.5
+      }
+    }
+  ],
+  "dropped": [
+    {
+      "id": "te7f1c913",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tc3e52b78",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t419a0329",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t5fdf17f0",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tf478b6dd",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tb5978ae9",
+      "feedId": "bbc-tech",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tdfb33e12",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t432035bb",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t7c798981",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t45200a65",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tb9512f08",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tc9198c66",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t243f9e09",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t32ce33bb",
+      "feedId": "bbc-science",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t718124cf",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t39f879d5",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tb2676165",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t689828ca",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tf623b748",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "ta813d454",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t27dc3808",
+      "feedId": "hn",
+      "reason": "tragedy"
+    }
+  ],
+  "pool": [
+    {
+      "id": "t3003b924",
+      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "teaca2795",
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t997b4981",
+      "title": "China warns of global economic chaos over US chip law",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tca6d4edb",
+      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t953a47d4",
+      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tfad42259",
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "td83825ff",
+      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t0d52ab5b",
+      "title": "Belgium's king uses Christmas message to call for end to political crisis",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t94646b45",
+      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t256d38d1",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t2da649ad",
+      "title": "Australian mainland set for first white Christmas in 20 years",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t8763110b",
+      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tf99aebde",
+      "title": "US and China agree to extend trade truce by six months",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "td0bb6c53",
+      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t64a9adb0",
+      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tcb84cfdd",
+      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t3df4ce7e",
+      "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tda5c270e",
+      "title": "Why talk of US military action against Cuba is growing",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t7ba56915",
+      "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t2c7d9ef3",
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t8337105d",
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t4b44870a",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tfa92e495",
+      "title": "Why new US chip controls will be all but impossible to enforce",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t1427da06",
+      "title": "Why TV prices are beating inflation",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t12fea5c2",
+      "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tfec9b71b",
+      "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t3e05ce0a",
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t71eb55cc",
+      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t97a477f0",
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "ta800de33",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "domain": "bbc.co.uk"
+    }
+  ]
+}
