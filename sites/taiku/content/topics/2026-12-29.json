@@ -1,0 +1,466 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T19:48:10.424Z",
+  "sourceSnapshotHash": "b47fdc1682918f73",
+  "feeds": [
+    {
+      "feed": "bbc-world",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "bbc-tech",
+      "ok": true,
+      "items": 21,
+      "kept": 21
+    },
+    {
+      "feed": "bbc-science",
+      "ok": true,
+      "items": 25,
+      "kept": 19
+    },
+    {
+      "feed": "bbc-culture",
+      "ok": true,
+      "items": 19,
+      "kept": 19
+    },
+    {
+      "feed": "bbc-sport",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "ap",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "verge",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "hn",
+      "ok": true,
+      "items": 20,
+      "kept": 20
+    },
+    {
+      "feed": "google-trends",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "reddit-popular",
+      "ok": false,
+      "error": "HTTP 403"
+    }
+  ],
+  "picks": [
+    {
+      "id": "td4af335e",
+      "title": "NFL Scores, News & Stats | Latest Super Bowl News",
+      "url": "https://apnews.com/hub/nfl",
+      "source": "AP News",
+      "domain": "apnews.com",
+      "feedId": "ap",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-29T18:38:35.000Z",
+      "score": 1.034,
+      "keys": {
+        "sports": 1,
+        "culture": 1,
+        "world": 1.5
+      }
+    },
+    {
+      "id": "t5cedb7b6",
+      "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+      "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o",
+      "source": "BBC News",
+      "domain": "bbc.co.uk",
+      "feedId": "bbc-world",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-29T16:44:33.000Z",
+      "score": 1.013,
+      "keys": {
+        "politics": 1,
+        "world": 2.5,
+        "culture": 1
+      }
+    },
+    {
+      "id": "tb472d1c8",
+      "title": "Wall Street losing ground as declines in big tech and travel stocks weigh on market",
+      "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-cuba-8073a570b4d5bb0bf674b10c9cfafad6",
+      "source": "AP News",
+      "domain": "apnews.com",
+      "feedId": "ap",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-29T16:46:00.000Z",
+      "score": 0.986,
+      "keys": {
+        "tech": 1,
+        "economy": 1,
+        "world": 1.5
+      }
+    }
+  ],
+  "dropped": [
+    {
+      "id": "tb03b6432",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t85d393b0",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t436b29b8",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t007497cb",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t9d3aab5b",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tecf1e93b",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t1e536ae3",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t3d21e879",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t1d3dd7fc",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "teb22668a",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tb5978ae9",
+      "feedId": "bbc-tech",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tdfb33e12",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t432035bb",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t7c798981",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t45200a65",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tb9512f08",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tc9198c66",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t62ce2fd0",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t243f9e09",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tc3e52b78",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t32ce33bb",
+      "feedId": "bbc-science",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t9aab87ae",
+      "feedId": "bbc-science",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t74cc02e2",
+      "feedId": "bbc-science",
+      "reason": "duplicate"
+    },
+    {
+      "id": "ta523bdba",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t0d9316c6",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t5a4c1caf",
+      "feedId": "bbc-sport",
+      "reason": "nsfw"
+    },
+    {
+      "id": "te7272c2d",
+      "feedId": "bbc-sport",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t1c06d4ce",
+      "feedId": "bbc-sport",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t42023687",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tcaf34f69",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t3dc02a6f",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tf771f4a8",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t12d98ec9",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tfd07d83d",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t3d0eee41",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t68d816ba",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tb369bdd6",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tc6803d1a",
+      "feedId": "ap",
+      "reason": "tragedy"
+    }
+  ],
+  "pool": [
+    {
+      "id": "t92d15510",
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tdf3d58e5",
+      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t55eda262",
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tcd7583aa",
+      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tf8ab1e1b",
+      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "ta2ec2b6a",
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t375cfbb9",
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tecc03eb6",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t8967dc53",
+      "title": "Historic Paris BHV department store closes after 170 years",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t5ac89f11",
+      "title": "Hawaii volcano breaks record with 59th eruption since 2024",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t5cedb7b6",
+      "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tc57bf39c",
+      "title": "How we got here: 7 moments that explain US-Cuba relations",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t907c1553",
+      "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tb6806b4f",
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t8519266b",
+      "title": "How the rivalry between the US and Cuba began",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t73d0bf88",
+      "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t6a01f589",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t61679764",
+      "title": "Indian courts have more than 50 million pending cases - can AI help?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t1fb99add",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t997b4981",
+      "title": "China warns of global economic chaos over US chip law",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t256d38d1",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t8337105d",
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t4b44870a",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tfa92e495",
+      "title": "Why new US chip controls will be all but impossible to enforce",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t1427da06",
+      "title": "Why TV prices are beating inflation",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t12fea5c2",
+      "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tfec9b71b",
+      "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t1d7dfe18",
+      "title": "Tech Life",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "taa5f4ee6",
+      "title": "Tech Now",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tf4671761",
+      "title": "Cushendun teenager joins project to save hometown coastline",
+      "domain": "bbc.co.uk"
+    }
+  ]
+}
