@@ -1,0 +1,398 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T19:16:56.250Z",
+  "sourceSnapshotHash": "406d1038fb4c3dc4",
+  "feeds": [
+    {
+      "feed": "bbc-world",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "bbc-tech",
+      "ok": true,
+      "items": 21,
+      "kept": 18
+    },
+    {
+      "feed": "bbc-science",
+      "ok": true,
+      "items": 25,
+      "kept": 19
+    },
+    {
+      "feed": "bbc-culture",
+      "ok": true,
+      "items": 25,
+      "kept": 20
+    },
+    {
+      "feed": "bbc-sport",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "ap",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "verge",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "hn",
+      "ok": true,
+      "items": 20,
+      "kept": 20
+    },
+    {
+      "feed": "google-trends",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "reddit-popular",
+      "ok": false,
+      "error": "HTTP 403"
+    }
+  ],
+  "picks": [
+    {
+      "id": "tbb21cba0",
+      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no",
+      "source": "BBC News",
+      "domain": "bbc.co.uk",
+      "feedId": "bbc-world",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-30T18:49:24.000Z",
+      "score": 1.048,
+      "keys": {
+        "politics": 1,
+        "world": 1.5
+      }
+    },
+    {
+      "id": "t947e0ad7",
+      "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o",
+      "source": "BBC News",
+      "domain": "bbc.co.uk",
+      "feedId": "bbc-world",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-30T17:50:01.000Z",
+      "score": 1.034,
+      "keys": {
+        "politics": 2,
+        "world": 1.5
+      }
+    },
+    {
+      "id": "tb6abcd6d",
+      "title": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins",
+      "url": "https://apnews.com/article/russia-ukraine-war-attack-prisoner-swap-ceasefire-d0b8232d8d353420dae9849ba5166116",
+      "source": "AP News",
+      "domain": "apnews.com",
+      "feedId": "ap",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-30T17:55:00.000Z",
+      "score": 0.979,
+      "keys": {
+        "world": 2.5,
+        "politics": 1
+      }
+    }
+  ],
+  "dropped": [
+    {
+      "id": "t0b11307b",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tcf0bcb40",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t0e2d83aa",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t9ae06493",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t1d7dfe18",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tdfb33e12",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t432035bb",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t45200a65",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tb9512f08",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tc9198c66",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t007497cb",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t62ce2fd0",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t3d21e879",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t243f9e09",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t9aab87ae",
+      "feedId": "bbc-science",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t74cc02e2",
+      "feedId": "bbc-science",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t32ce33bb",
+      "feedId": "bbc-science",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t98ecc744",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t0d9316c6",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t1732dbcf",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tc2b14865",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t27c49740",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t222bf648",
+      "feedId": "verge",
+      "reason": "tragedy"
+    },
+    {
+      "id": "td59403fd",
+      "feedId": "verge",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t86f0d9a9",
+      "feedId": "verge",
+      "reason": "tragedy"
+    }
+  ],
+  "pool": [
+    {
+      "id": "ted68d4c2",
+      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tbb21cba0",
+      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t49cb353b",
+      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t0e090af5",
+      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t62af7c25",
+      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t2683f407",
+      "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tfba38b83",
+      "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tef8a9aa3",
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tfd4cbb07",
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t7ed110e9",
+      "title": "New Dune film to be released in China despite cancellation of premiere",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t947e0ad7",
+      "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t9c32e781",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tc8516f2f",
+      "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t3d2f68b8",
+      "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "ta290a4f1",
+      "title": "Ukrainians hope for respite ahead of new year ceasefire",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t67c9dbc8",
+      "title": "Watch: Combining life on Kyiv's front line and backstage at the ballet",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t719a0643",
+      "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t5ac89f11",
+      "title": "Hawaii volcano breaks record with 59th eruption since 2024",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t5cedb7b6",
+      "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tbffe3366",
+      "title": "The end of the world? Why some experts are worried - and others aren't",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t1d2b363a",
+      "title": "'The space mission that's kept me awake at night'",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t73d0bf88",
+      "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t6a01f589",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t61679764",
+      "title": "Indian courts have more than 50 million pending cases - can AI help?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t1fb99add",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t997b4981",
+      "title": "China warns of global economic chaos over US chip law",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t256d38d1",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t8337105d",
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t4b44870a",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tfa92e495",
+      "title": "Why new US chip controls will be all but impossible to enforce",
+      "domain": "bbc.co.uk"
+    }
+  ]
+}
