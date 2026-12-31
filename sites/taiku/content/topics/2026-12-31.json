@@ -1,0 +1,398 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T19:42:14.124Z",
+  "sourceSnapshotHash": "9c26aec2d6d13e11",
+  "feeds": [
+    {
+      "feed": "bbc-world",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "bbc-tech",
+      "ok": true,
+      "items": 21,
+      "kept": 16
+    },
+    {
+      "feed": "bbc-science",
+      "ok": true,
+      "items": 25,
+      "kept": 20
+    },
+    {
+      "feed": "bbc-culture",
+      "ok": true,
+      "items": 25,
+      "kept": 20
+    },
+    {
+      "feed": "bbc-sport",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "ap",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "verge",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "hn",
+      "ok": true,
+      "items": 20,
+      "kept": 20
+    },
+    {
+      "feed": "google-trends",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "reddit-popular",
+      "ok": false,
+      "error": "HTTP 403"
+    }
+  ],
+  "picks": [
+    {
+      "id": "tb7a8ebb1",
+      "title": "What made California storms bad enough to postpone the Rose Parade",
+      "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+      "source": "The Verge",
+      "domain": "theverge.com",
+      "feedId": "verge",
+      "tier": "curated",
+      "kind": "news",
+      "section": "tech",
+      "publishedAt": "2026-12-31T19:24:54.000Z",
+      "score": 1.125,
+      "keys": {
+        "science": 1,
+        "tech": 1.5
+      }
+    },
+    {
+      "id": "t2c3c4d84",
+      "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+      "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o",
+      "source": "BBC News",
+      "domain": "bbc.co.uk",
+      "feedId": "bbc-science",
+      "tier": "curated",
+      "kind": "news",
+      "section": "science",
+      "publishedAt": "2026-12-31T19:11:20.000Z",
+      "score": 1.036,
+      "keys": {
+        "science": 2.5,
+        "memes": 0.7
+      }
+    },
+    {
+      "id": "t755e94d4",
+      "title": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
+      "url": "https://apnews.com/article/trump-chinese-car-ban-bill-c5a9fdb08871ad61013e6ed2a78d191d",
+      "source": "AP News",
+      "domain": "apnews.com",
+      "feedId": "ap",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2026-12-31T17:28:00.000Z",
+      "score": 1.003,
+      "keys": {
+        "politics": 1,
+        "world": 1.5
+      }
+    }
+  ],
+  "dropped": [
+    {
+      "id": "ta08fc77b",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tdf5e9f4d",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t0924788a",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t0b11307b",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tcf0bcb40",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t0e2d83aa",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t1d7dfe18",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tdfb33e12",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t432035bb",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t45200a65",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tb9512f08",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tc9198c66",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t80313927",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t007497cb",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t62ce2fd0",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t9ccb4340",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t74cc02e2",
+      "feedId": "bbc-science",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t98ecc744",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t0d9316c6",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t611a19bf",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tcfe05b9e",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t18189224",
+      "feedId": "ap",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t222bf648",
+      "feedId": "verge",
+      "reason": "tragedy"
+    },
+    {
+      "id": "td59403fd",
+      "feedId": "verge",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t0d589935",
+      "feedId": "hn",
+      "reason": "tragedy"
+    }
+  ],
+  "pool": [
+    {
+      "id": "t2e1d5bd2",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t8d4cb6eb",
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tda08ee6e",
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t45d8dcee",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tef169598",
+      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t4586bbef",
+      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t9103a0e0",
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t33c0933a",
+      "title": "Former Liberia vice-president ordered back to prison over drug charges",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tc8516f2f",
+      "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t0e090af5",
+      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tfd4cbb07",
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t62af7c25",
+      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "ted68d4c2",
+      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t2683f407",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tef8a9aa3",
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tfba38b83",
+      "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t7ed110e9",
+      "title": "New Dune film to be released in China despite cancellation of premiere",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t947e0ad7",
+      "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t9c32e781",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t73d0bf88",
+      "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t6a01f589",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t61679764",
+      "title": "Indian courts have more than 50 million pending cases - can AI help?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t1fb99add",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t997b4981",
+      "title": "China warns of global economic chaos over US chip law",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t256d38d1",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t8337105d",
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t4b44870a",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t6b0e042f",
+      "title": "Tech Life",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "taa5f4ee6",
+      "title": "Tech Now",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t2c3c4d84",
+      "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+      "domain": "bbc.co.uk"
+    }
+  ]
+}
