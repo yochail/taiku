@@ -1,0 +1,379 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T19:39:33.771Z",
+  "sourceSnapshotHash": "0c1f5328a89866e5",
+  "feeds": [
+    {
+      "feed": "bbc-world",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "bbc-tech",
+      "ok": true,
+      "items": 21,
+      "kept": 18
+    },
+    {
+      "feed": "bbc-science",
+      "ok": true,
+      "items": 25,
+      "kept": 21
+    },
+    {
+      "feed": "bbc-culture",
+      "ok": true,
+      "items": 25,
+      "kept": 21
+    },
+    {
+      "feed": "bbc-sport",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "ap",
+      "ok": true,
+      "items": 25,
+      "kept": 25
+    },
+    {
+      "feed": "verge",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "hn",
+      "ok": true,
+      "items": 20,
+      "kept": 20
+    },
+    {
+      "feed": "google-trends",
+      "ok": true,
+      "items": 10,
+      "kept": 10
+    },
+    {
+      "feed": "reddit-popular",
+      "ok": false,
+      "error": "HTTP 403"
+    }
+  ],
+  "picks": [
+    {
+      "id": "ta8d212cb",
+      "title": "Iran will meet with regional foreign ministers as tensions rise, and other Mideast news",
+      "url": "https://apnews.com/article/mideast-gaza-january-1-2027-3f0e95770678ea3bff06f2b4313c986d",
+      "source": "AP News",
+      "domain": "apnews.com",
+      "feedId": "ap",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2027-01-01T18:22:00.000Z",
+      "score": 1.117,
+      "keys": {
+        "politics": 1,
+        "culture": 1,
+        "world": 1.5
+      }
+    },
+    {
+      "id": "ta789835b",
+      "title": "Storm Eric brings snow and ice for parts of the UK",
+      "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo",
+      "source": "BBC News",
+      "domain": "bbc.co.uk",
+      "feedId": "bbc-science",
+      "tier": "curated",
+      "kind": "news",
+      "section": "science",
+      "publishedAt": "2027-01-01T19:31:21.000Z",
+      "score": 0.986,
+      "keys": {
+        "science": 2.5
+      }
+    },
+    {
+      "id": "t12f4857f",
+      "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today",
+      "url": "https://apnews.com/hub/nba",
+      "source": "AP News",
+      "domain": "apnews.com",
+      "feedId": "ap",
+      "tier": "curated",
+      "kind": "news",
+      "section": "world",
+      "publishedAt": "2027-01-01T16:48:06.000Z",
+      "score": 0.982,
+      "keys": {
+        "sports": 1,
+        "culture": 1,
+        "world": 1.5
+      }
+    }
+  ],
+  "dropped": [
+    {
+      "id": "t30789ef6",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tf5626b0b",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t54d0bb1d",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "tdf5e9f4d",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t0924788a",
+      "feedId": "bbc-world",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t1d7dfe18",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tdfb33e12",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t432035bb",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t45200a65",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tb9512f08",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "tc9198c66",
+      "feedId": "bbc-tech",
+      "reason": "duplicate"
+    },
+    {
+      "id": "t87296f79",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "ta08fc77b",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t80313927",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t9ccb4340",
+      "feedId": "bbc-science",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t24f28594",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t98ecc744",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t0d9316c6",
+      "feedId": "bbc-culture",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t27465ec3",
+      "feedId": "bbc-sport",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t12ec0d77",
+      "feedId": "ap",
+      "reason": "tragedy"
+    },
+    {
+      "id": "t820f2453",
+      "feedId": "ap",
+      "reason": "tragedy"
+    }
+  ],
+  "pool": [
+    {
+      "id": "t6d98d6bf",
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t7714b965",
+      "title": "Inside Havana shipyard targeted by US strikes",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t533e36f9",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tf50c49a6",
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tcd2e8374",
+      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tc542652f",
+      "title": "In pictures: World rings in new year with spectacular celebrations",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t6b68004c",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t4dc60b23",
+      "title": "Powerful storm threatens second tornado near Los Angeles",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t8d4cb6eb",
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t2e1d5bd2",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tef169598",
+      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t45d8dcee",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t4586bbef",
+      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t9103a0e0",
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t33c0933a",
+      "title": "Former Liberia vice-president ordered back to prison over drug charges",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tc8516f2f",
+      "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t0e090af5",
+      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tfd4cbb07",
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t62af7c25",
+      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "ted68d4c2",
+      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "tef8a9aa3",
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t9c32e781",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t73d0bf88",
+      "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t6a01f589",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t61679764",
+      "title": "Indian courts have more than 50 million pending cases - can AI help?",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t1fb99add",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t997b4981",
+      "title": "China warns of global economic chaos over US chip law",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t256d38d1",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t8337105d",
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "domain": "bbc.co.uk"
+    },
+    {
+      "id": "t4b44870a",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "domain": "bbc.co.uk"
+    }
+  ]
+}
